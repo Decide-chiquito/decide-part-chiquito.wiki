@@ -1,8 +1,6 @@
-# Nombre del proyecto, por ejemplo: decide-full-guadalquivir-1
-decide-part-chiquito
-
-grupo X (1, 2 o 3 según corresponda)
-Curso escolar: 2021/2022
+# decide-part-chiquito-1
+Grupo 1 \n
+Curso escolar: 2021/2022 \n
 Asignatura: Evolución y gestión de la configuración
 ## Miembros del grupo (en orden alfabético según apellido):
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
@@ -10,6 +8,7 @@ Asignatura: Evolución y gestión de la configuración
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
 [Apellidos, nombre](https://github.com/nombredeusuariodegithub)
+
 # Resumen de total de reuniones empleadas en el equipo
 Total de reuniones: TR
 Total de reuniones presenciales: TRP
