@@ -73,7 +73,7 @@ Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento
  -- | -- | -- | -- | -- | -- | -- 
 Baquero Villena, Carlos | HH | XX | YY | ZZ | II | Descripción breve
 Campano Galán, Alejandro | HH | XX | YY | ZZ | II | Descripción breve
-Campos Garrido, Juan Jesús| 75 | 22 | 550+ | 9 | 11 | Principalmente me he encargado de implementar el recuento votos según el método d'hondt, de la implementación de gráficas para las votaciones cuyos recuentos implequen escaños y un algoritmo para que apartir de una votación con censo y otra sin censo, se copie el censo de la que tiene censo a la que no tiene
+Campos Garrido, Juan Jesús| 75 | 22 | 550+ | 9 | 11 | Principalmente me he encargado de implementar el recuento votos según el método d'hondt, de la implementación de gráficas para las votaciones cuyos recuentos implequen escaños y un algoritmo para que apartir de una votación con censo y otra sin censo, se copie el censo de la que tiene censo a la que no tiene, en último lugar he investigado y he conseguido crear un certificado digital ficticio pero funcional para las pruebas del inicio de sesión por certificado digital
 Carretero Díaz, Antonio | HH | XX | YY | ZZ | II | Descripción breve
 Cortabarra Romero, David | HH | XX | YY | ZZ | II | Descripción breve
 Mera Gómez, Pablo | HH | XX | YY | ZZ | II | Descripción breve
