@@ -1,13 +1,16 @@
 # decide-part-chiquito
-Grupo 1 \n
-Curso escolar: 2021/2022 \n
+Grupo 1 
+
+Curso escolar: 2021/2022 
+
 Asignatura: Evolución y gestión de la configuración
-## Miembros del grupo (en orden alfabético según apellido):
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub)
-[Apellidos, nombre](https://github.com/nombredeusuariodegithub)
+## Miembros del grupo 
+[Baquero Villena, Carlos](https://github.com/carloosbaquero)
+[Campano Galán, Alejandro](https://github.com/Alejandrocg024)
+[Campos Garrido, Juan Jesús](https://github.com/jucamgar2)
+[Carretero Díaz, Antonio](https://github.com/antcardia)
+[Cortabarra Romero, David](https://github.com/davcorrom)
+[Mera Gómez, Pablo](https://github.com/PabloMera6)
 
 # Resumen de total de reuniones empleadas en el equipo
 Total de reuniones: TR
