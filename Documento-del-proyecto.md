@@ -65,3 +65,24 @@ Se presentará un ejercicio con una propuesta concreta de cambio en la que a par
 
 Conclusiones y trabajo futuro
 Se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
+
+# Documento del proyecto
+## Indicadores del proyecto
+
+Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento
+ -- | -- | -- | -- | -- | -- | -- 
+Baquero Villena, Carlos | HH | XX | YY | ZZ | II | Descripción breve
+Campano Galán, Alejandro | HH | XX | YY | ZZ | II | Descripción breve
+Campos Garrido, Juan Jesús| 75 | 22 | 550+ | 9 | 11 | Principalmente me he encargado de implementar el recuento votos según el método d'hondt, de la implementación de gráficas para las votaciones cuyos recuentos implequen escaños y un algoritmo para que apartir de una votación con censo y otra sin censo, se copie el censo de la que tiene censo a la que no tiene
+Carretero Díaz, Antonio | HH | XX | YY | ZZ | II | Descripción breve
+Cortabarra Romero, David | HH | XX | YY | ZZ | II | Descripción breve
+Mera Gómez, Pablo | HH | XX | YY | ZZ | II | Descripción breve
+Apellidos, nombre | HH | XX | YY | ZZ | II | Descripción breve 
+TOTAL | tHH | tXX | tYY | tZZ | tII | Descripción breve
+
+Evidencias de lo comentado en la tabla:
+
+[Se pueden ver las LoC y los commits en el siguiente enlace filtrando por fecha inicial superior al 22/10/2023 ya que el commit inicial se cuenta si no se hace filtrado por fecha](https://github.com/Decide-chiquito/decide-part-chiquito/graphs/contributors)
+
+[Las issues de cada integrante se pueden ver en el apartado de issues](https://github.com/Decide-chiquito/decide-part-chiquito/issues)
+
