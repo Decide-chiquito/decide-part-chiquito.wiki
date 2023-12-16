@@ -1,4 +1,35 @@
 # decide-part-chiquito
+Diario general
+
+Curso escolar: 2021/2022 
+
+Asignatura: Evolución y gestión de la configuración
+
+# Resumen de total de reuniones empleadas de forma general
+Total de reuniones: 3
+Total de reuniones presenciales: 1
+Total de reuniones virtuales: 2
+Total de tiempo empleado en reuniones presenciales: 1 hora
+Total de tiempo empleado en reuniones virtuales: 2 horas
+
+# Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
+## ACTA 2023-01
+
+Asistentes: Ambos grupos al completo
+
+Acuerdos tomados:
+Acuerdo 2021-01-01: Se ha acordado el acta de constitución y cual será la política de gestión del código para poder empezar a trabajar tras el primer milestone
+
+Acuerdo 2021-01-NN: redacción del acuerdo
+## ACTA 2021-02
+Asistentes: A, B, C
+Acuerdos tomados:
+Acuerdo 2021-02-01: redacción del acuerdo
+..
+Acuerdo 2021-02-NN: redacción del acuerdo
+
+
+# decide-part-chiquito
 Grupo 1 
 
 Curso escolar: 2021/2022 
@@ -6,18 +37,28 @@ Curso escolar: 2021/2022
 Asignatura: Evolución y gestión de la configuración
 ## Miembros del grupo 
 [Baquero Villena, Carlos](https://github.com/carloosbaquero)
+
 [Campano Galán, Alejandro](https://github.com/Alejandrocg024)
+
 [Campos Garrido, Juan Jesús](https://github.com/jucamgar2)
+
 [Carretero Díaz, Antonio](https://github.com/antcardia)
+
 [Cortabarra Romero, David](https://github.com/davcorrom)
+
 [Mera Gómez, Pablo](https://github.com/PabloMera6)
 
 # Resumen de total de reuniones empleadas en el equipo
-Total de reuniones: TR
-Total de reuniones presenciales: TRP
-Total de reuniones virtuales: TRV
-Total de tiempo empleado en reuniones presenciales: TTRP
-Total de tiempo empleado en reuniones virtuales: TTRP
+Total de reuniones: 5
+
+Total de reuniones presenciales: 2
+
+Total de reuniones virtuales: 3
+
+Total de tiempo empleado en reuniones presenciales: 2 horas
+
+Total de tiempo empleado en reuniones virtuales: 3 horas
+
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ## ACTA 2021-01
 (usar el formato año-identificador para poner número al acta. En dicho identificador se recomienda usar un número incremental. La primera reunión deberá tener los acuerdos tomados para el "acta fundacional" según lo que se refleja en el enunciado del proyecto)
@@ -67,29 +108,3 @@ Acuerdo 2021-02-01: redacción del acuerdo
 ..
 Acuerdo 2021-02-NN: redacción del acuerdo
 
-# decide-part-chiquito
-Diario general
-Curso escolar: 2021/2022 \n
-Asignatura: Evolución y gestión de la configuración
-
-# Resumen de total de reuniones empleadas de forma general
-Total de reuniones: TR
-Total de reuniones presenciales: TRP
-Total de reuniones virtuales: TRV
-Total de tiempo empleado en reuniones presenciales: TTRP
-Total de tiempo empleado en reuniones virtuales: TTRP
-# Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
-## ACTA 2021-01
-(usar el formato año-identificador para poner número al acta. En dicho identificador se recomienda usar un número incremental. La primera reunión deberá tener los acuerdos tomados para el "acta fundacional" según lo que se refleja en el enunciado del proyecto)
-
-Asistentes: A, B, C
-Acuerdos tomados:
-Acuerdo 2021-01-01: redacción del acuerdo
-..
-Acuerdo 2021-01-NN: redacción del acuerdo
-## ACTA 2021-02
-Asistentes: A, B, C
-Acuerdos tomados:
-Acuerdo 2021-02-01: redacción del acuerdo
-..
-Acuerdo 2021-02-NN: redacción del acuerdo
