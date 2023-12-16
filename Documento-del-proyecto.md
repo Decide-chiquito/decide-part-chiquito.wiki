@@ -98,3 +98,15 @@ Los equipos decide-part-chiquito-1 y decide-part-chiquito-2 se han integrado y h
 - Interfaces responsive, el grupo decide-part-chiquito-1 se ha encargado de hacer que todas las interfaces se vena bien en dispositivos móviles incluyendo también las interfaces del grupo decide-part-chiquito-2
 
 - Ambos grupos tambien han colaborado en la revisión del codigo, ya que cuando se ha subido alguna pull request en algunos casos los integrantes de un equipo han revisado el código que han subido los integrantes del otro equipo.
+
+## Resumen ejecutivo
+
+## Descripción del sistema
+
+## Visión global del proceso de desarrollo
+
+## Entorno de desarrollo
+
+## Ejercicio de propuesta de cambio
+
+## Conclusiones y trabajo futuro
