@@ -86,3 +86,13 @@ Evidencias de lo comentado en la tabla:
 
 [Las issues de cada integrante se pueden ver en el apartado de issues](https://github.com/Decide-chiquito/decide-part-chiquito/issues)
 
+## Integración con otros equipos
+Los equipos decide-part-chiquito-1 y decide-part-chiquito-2 se han integrado y han trabajado juntos para varías tareas como por ejemplo:
+
+- Despliegue, el grupo decide-part-chiquito-1 ha preparado docker y vagrant y el grupo decide-part-chiquito-2 ha preparado el despliegue en Render. Además a lo largo del desarrollo han surgido problemas como la perdida de los estilos del proyecto en docker, para arreglar problemas de este estilo ambos equipos han colaborado.
+
+- Traducción,
+
+- Automatización de la integración,
+
+- Interfaces responsive, 
