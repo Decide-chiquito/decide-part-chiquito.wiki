@@ -115,7 +115,7 @@ Acuerdo 2023-05-01: Se ha acrodado como se grabará el video para la entrega
 
 Acuerdo 2023-05-02: Se ha acordado el día de grabación del video
 
-# decide-part-chiquito
+# decide-part-chiquito-2
 Grupo 2 \n
 Curso escolar: 2021/2022 \n
 Asignatura: Evolución y gestión de la configuración
