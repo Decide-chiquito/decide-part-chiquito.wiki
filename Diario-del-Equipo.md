@@ -1,7 +1,7 @@
 # decide-part-chiquito
 Diario general
 
-Curso escolar: 2021/2022 
+Curso escolar: 2022/2023 
 
 Asignatura: Evolución y gestión de la configuración
 
@@ -53,12 +53,9 @@ Acuerdo 2023-04-02: Se han acordado las nuevas tareas para cada grupo
 
 Acuerdo 2023-04-03: Se ha acordado la nueva política de integración continua
 
-# decide-part-chiquito
+# decide-part-chiquito-1
 Grupo 1 
 
-Curso escolar: 2021/2022 
-
-Asignatura: Evolución y gestión de la configuración
 ## Miembros del grupo 
 [Baquero Villena, Carlos](https://github.com/carloosbaquero)
 
@@ -85,11 +82,12 @@ Total de tiempo empleado en reuniones virtuales: 3 horas
 
 # Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ## ACTA 2021-01
-(usar el formato año-identificador para poner número al acta. En dicho identificador se recomienda usar un número incremental. La primera reunión deberá tener los acuerdos tomados para el "acta fundacional" según lo que se refleja en el enunciado del proyecto)
 
-Asistentes: A, B, C
+Asistentes: Antonio, Juan Jesús, Pablo, Carlos, Alejandro y David
+
 Acuerdos tomados:
-Acuerdo 2021-01-01: redacción del acuerdo
+
+Acuerdo 2021-01-01: redacción del 
 ..
 Acuerdo 2021-01-NN: redacción del acuerdo
 ## ACTA 2021-02
