@@ -97,6 +97,48 @@ Los equipos decide-part-chiquito-1 y decide-part-chiquito-2 se han integrado y h
 > (1.500 palabras aproximadamente)
 > Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
 
+En este apartado, trataremos de comentar de forma detallada una descripción del sistema en el que hemos trabajado. Para ello, trataremos de realizar una descripción de todos los componentes del sistema tanto técnica como funcional y las relaciones que tienen los mismos. Para finalizar, trataremos de enumerar detalladamente todos los cambios que hemos realizado.
+
+Nuestro sistema trata de una plataforma de voto electrónico llamada Decide, un sistema desarrollado para la asignatura Evaluación y Gestión de la Configuración  al que vamos a aplicarle ciertos incrementos funcionales para tratar de adaptarlo a nuestras necesidades.
+
+En este caso, la arquitectura de Decide trata de ciertos subsistemas que funcionan de forma independiente conectados entre sí mediante API. Esto permite que cada parte se encargue de una tarea concreta en el sistema de voto. Por tanto, tendremos que coordinar todo el desarrollo para que se puedan comunicar y el sistema funcione en conjunto correctamente. A continuación, detallamos los subsistemas:
+
+* **Autenticación (Authentication)**:
+Este componente garantiza toda la seguridad e integridad del proceso de autenticación de los votantes, evitando fraudes y suplantaciones. Con esto, conseguimos que nuestro sistema sepa exactamente la persona que va a votar y que no pueda votar más de una vez. Utiliza técnicas seguras de autenticación como puede ser el uso de tokens.	
+Se integra con _usuarios_ para validar la identidad durante el registro, inicio o edición. También, _Censo y cabina de votación_ para comprobar si el usuario está en el censo y puede votar.
+
+* **Cabina de votación (Booth)**:
+Se basa en la interfaz para poder votar, mostrando una votación en concreto y permitiendo al votante ejercer su derecho. Desarrolla una interfaz de usuario intuitiva y segura. Se integra con el módulo de _votaciones_ para obtener la votación sobre la que se va a votar y _recuento_ para mandar el voto que se ha realizado. También, _Censo y autenticación_ para comprobar si el usuario está en el censo y puede votar.
+
+* **Base (Base)**:
+Este subsistema se utiliza en forma de librería, ofreciendo distintas funcionalidades comunes para los demás.
+Proporciona funciones comunes para todos los subsistemas. Se integra con la mayoría de los subsistemas.
+
+* **Censo (Census)**:
+Trata de autorizar a una persona concreta votar en una votación concreta, es decir, gestiona la lista de votantes autorizados para cada votación. Se integra con _autenticación y cabina de votación_ para comprobar si el usuario está en el censo y puede votar.
+
+* **Recuento (Mixnet)**:
+Se encarga de toda la parte criptográfica de una votación a la hora de cifrar los votos para, más tarde, descifrarlos y poder realizar el recuento. Diremos que se trata de una red de ordenadores que van a generar una clave compartida para cifrar los votos y de esta manera, solo se podrá descifrar cuando todas las autoridades se pongan de acuerdo. A la hora de contar los votos, se aplica un barajado, cumpliendo el anonimato de cada votante sin saber qué ha votado cada usuario. Implementa algoritmos criptográficos para asegurar la 
+ confidencialidad y anonimato de los votos con una red de distintos ordenadores que participan en el proceso. Se integra con _cabina de votación_ de la que recibe un voto y lo manda al subsistema de _almacenamiento de votos_. Tras hacer el correspondiente recuento, envía los votos para el _post-procesado_.
+
+* **Post-procesado (Postproc)**:
+Este subsistema es el encargado de procesar los resultados del recuento. Es decir, se encarga de traducir y aplicar las reglas que hayamos definido al recuento. Implementa los algoritmos específicos para cada método de recuento con lógica avanzada como pueden ser la ley d´Hont. Se integra con _votación y visualizador_ al obtener la votación y el tipo de procesamiento que necesita y enviarlo al _Visualizador_. También, con _Autenticación_ al necesitar el token del autenticado para realizar todos los cálculos.
+
+* **Almacenamiento de votos (Store)**:
+Se encarga de todo el almacenamiento de votos cifrados. Incluye toda la información en la base de datos de los elementos cifrados para garantizar la confidencialidad. Se integra con el _recuento _ para almacenar los votos cifrados y obtenerlos para, posteriormente, descifrar.
+
+* **Votaciones (Voting)**:
+Es la base de todo el proyecto, define una posible votación con una pregunta asociada con distintas opciones y configuraciones. Almacena toda la información detallada sobre las votaciones. Se integra con varios como pueden ser el _Censo, Cabina de votación, Post-procesado, Visualizador_, ya que todos necesitan saber la votación que están tratando.
+
+* **Visualizador (Visualizer)**:
+Encargado de obtener el post-procesado y mostrarlo de manera gráfica y entendible para el usuario final. Trata de desarrollar una interfaz gráfica representando todos los resultados.	Se integra con _Votación y post-procesado_ ya que recibe los datos de la votación y el recuento para mostrarlos al usuario.
+
+* **Usuarios (Users)**:
+Este módulo está fuertemente relacionado con el módulo de autenticación pero la diferencia está en que este módulo permite al usuario final realizar todos los procesos de registro, inicio y edición de forma autónoma  sin necesidad de que lo realice el administrador. De forma técnica diremos que gestiona toda la información de los usuarios. Se integra con _autenticación_ al validar la identidad de las personas que están haciendo uso de este modulo.
+
+A continuación, se detallará todos los cambios que hemos desarrollado los miembros de decide-part-chiquito1 al proyecto:
+* 
+
 ### Visión global del proceso de desarrollo 
 Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 La finalidad de este apartado es mostrar le proceso que se ha seguido que se ha seguido para implementar cambios en el proyecto. Enlazando el proceso con las herramientas y se podrán un ejemplo de un cambio para mostrar como abordaríamos el desarrollo de dicho cambio hasta llevarlo a producción. 
