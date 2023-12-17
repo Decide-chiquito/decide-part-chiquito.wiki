@@ -69,16 +69,20 @@ Los equipos decide-part-chiquito-1 y decide-part-chiquito-2 se han integrado y h
 
 - Ambos grupos tambien han colaborado en la revisión del codigo, ya que cuando se ha subido alguna pull request en algunos casos los integrantes de un equipo han revisado el código que han subido los integrantes del otro equipo.
 
-## Resumen ejecutivo (800 palabras aproximadamente)
+## Resumen ejecutivo 
+> (800 palabras aproximadamente)
 > Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: 
 
-### Descripción del sistema (1.500 palabras aproximadamente)
+### Descripción del sistema 
+> (1.500 palabras aproximadamente)
 > Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
 
-### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
+### Visión global del proceso de desarrollo 
+> (1.500 palabras aproximadamente)
 > Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 
 
-### Entorno de desarrollo (800 palabras aproximadamente)
+### Entorno de desarrollo 
+> (800 palabras aproximadamente)
 > Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
 El entorno de desarrollo que ha decidido usar el equipo decide-part-chiquito1 ha sido **Visual Studio Code** dado que todos estamos familiarizados con el mismo tras usarlo durante toda la carrera. Sin embargo, si hablamos de la manera en la que hemos utilizado Ubuntu, difiere un poco. Casi todos los miembros del grupo han instalado una partición con **Ubuntu 22.03 LTS**, pero el miembro Carlos Baquero Villena ha preferido utilizar **wsl2** (Windows Subsystem for Linux) dado que su ordenador no le permitía crear una partición con Ubuntu. Con respecto a la versión de **Python** usada, se ha instalado la recomendada a principio de curso **(Python 3.10)** dentro del entorno virtual que más adelante se explicará cómo instalar.
 
