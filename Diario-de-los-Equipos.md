@@ -60,6 +60,9 @@ Acuerdo 2023-04-02: Se han acordado las nuevas tareas para cada grupo
 
 Acuerdo 2023-04-03: Se ha acordado la nueva política de integración continua
 
+
+***
+
 # decide-part-chiquito-1
 * Grupo 2
 * Curso escolar: 2023/2024
@@ -125,6 +128,9 @@ Acuerdos tomados:
 Acuerdo 2023-07-01: Se ha acordado cómo se grabará el video para la entrega
 
 Acuerdo 2023-07-02: Se ha acordado el día de grabación del video
+
+
+***
 
 # decide-part-chiquito-2
 
