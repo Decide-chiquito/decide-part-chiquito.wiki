@@ -16,7 +16,8 @@
 
 
 > [Carretero Díaz, Antonio](https://github.com/antcardia)
-> > ![Foto Uni peque](https://github.com/Decide-chiquito/decide-part-chiquito/assets/72875624/5dc6e446-8cea-414b-9941-f6621035d140)
+> > ![Foto Uni peque](https://github.com/Decide-chiquito/decide-part-chiquito/assets/72875624/39414dba-2237-4ed6-9317-051b9ca6a507)
+
 
 
 
