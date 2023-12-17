@@ -1,9 +1,8 @@
 # decide-part-chiquito
-Diario general
-
-Curso escolar: 2022/2023 
-
-Asignatura: Evolución y gestión de la configuración
+* Diario común para los grupos decide-part-chiquito1 y decide-part-chiquito2
+* grupo X (1, 2 o 3 según corresponda)
+* Curso escolar: 2023/2024
+* Asignatura: Evolución y gestión de la configuración
 
 # Resumen de total de reuniones empleadas de forma general
 Total de reuniones: 4
@@ -53,7 +52,7 @@ Asistentes: Ambos grupos al completo
 
 Acuerdos tomados:
 
-Acuerdo 2023-04-01: Se ha acordado como continuaremos trabajando tras el segundo milestone
+Acuerdo 2023-04-01: Se ha acordado cómo continuaremos trabajando tras el segundo milestone
 
 Acuerdo 2023-04-02: Se han acordado las nuevas tareas para cada grupo
 
