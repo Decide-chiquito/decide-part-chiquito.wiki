@@ -202,7 +202,48 @@ Si necesita acceso como administrador, puede usar como credenciales de administr
 
 Tras realizar todos los pasos, ya podrá levantar el proyecto y acceder a la url **localhost:8000** sin ningún problema.
 ### Ejercicio de propuesta de cambio
-> Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
+Como ejemplo de propuesta de cambio proponemos hacer un tipo nuevo de recuento, por ejemplo Webster. Para implementar esta funcionalidad, los módulos modificados serían: voting, para permitir elegir el tipo de recuento que quieres usar en la votación y añadir el recuento de webster, postproc para realizar la lógica del recuento de webster y visualizer para poder mostrar los resultados con escaños adaptados a este nuevo tipo de recuento.
+
+Para llevar a cabo este incremento, un miembro del grupo debería crear una nueva issue en GitHub en la cuál simplemente añade un título que describa en pocas palabras qué se debe implementar. Tras ello, añadirá en Drive, en el listado de incidencias, el ID de dicha incidencia, una breve descripción y el tipo de incidencia, luego, a través de la plataforma Whatsapp, en la que tenemos un grupo en común con todos los miembros de decide-part-chiquito, enviará un mensaje explicando la nueva incidencia encontrada y a qué módulos puede afectar dicha implementación. Además, al ser el cambio una nueva funcionalidad, debería añadir la issue en GitHub para que otro miembro realice test a la mejora que se implemente.
+
+Los miembros debaten la urgencia de la funcionalidad y acuerdan una persona encargada de solucionar dicha incidencia y un supervisor para que compruebe el correcto funcionamiento de la misma. Estos miembros deben rellenar y actualizar los campos tanto de la incidencia en el Drive como de la issue en GitHub, añadiendo las etiquetas correspondientes.
+
+Una vez hecho esto, el encargado de la issue creará una rama llamada feat/webster a través de develop, para ello, en la consola de comandos hará:
+
+- git checkout develop
+- git pull
+- git checkout -b feat/webster
+
+En esta rama el usuario hará todos los cambios necesarios para que funcione el nuevo recuento en los módulos acordados. Para poder realizar estos cambios, recomendamos el uso de Visual Studio Code entre todos los miembros, pero no limitamos el uso de cualquier entorno de desarrollo. Una vez hecho esto, a través de la consola hará:
+
+- git add .
+- git commit -m “feat webster count done
+
+Recuento webster finalizado completamente”
+- git push origin feat/webster
+
+Tras esto, la rama se actualiza en remoto y el encargado de la incidencia realizará una pull request desde esa rama hasta develop, en la descripción de la pull request añadirá una descripción detallada de los cambios realizados, incluyendo fotos si es necesario tanto de la funcionalidad como de los tests revisados que se ejecuten correctamente. Además, asignará la issue inicialmente creada a la pull request.
+
+Por último, el supervisor establecido al inicio del proceso, comprueba que todos los workflows automáticos lanzados al hacer la pull request funcionan adecuadamente, excepto el codacy, el cuál puede tener algún error siempre que no sea crítico, y accede a la rama nueva y comprueba que todo funciona correctamente, para ello, en la consola realiza los pasos siguientes:
+
+- git switch feat/webster
+- git pull
+- pip install -r requirements.txt
+- cd decide
+- ./manage.py makemigrations
+- ./manage.py migrate
+- ./manage.py test
+
+Si todos los tests funcionan correctamente, el supervisor realiza:
+
+- ./manage.py runserver
+
+De esta manera lanza el proyecto en local y comprueba que el nuevo recuento implementado funciona de manera adecuada y por tanto puede ser mergeado a la rama develop sin ningún problema.
+
+Tras estas comprobaciones, el supervisor confirma a través del grupo de Whatsapp que todo funciona correctamente, por lo tanto, un revisor acepta la pull request y adjunta alguna prueba del correcto funcionamiento si lo cree necesario y acepta el merge a la rama develop.
+
+Si seguimos con el flujo normal de una propuesta de cambio, se debe asignar los tests de la nueva funcionalidad a un miembro, preferiblemente que no haya formado parte del proceso, y dicho miembro se encargará de probar, diseñando nuevos tests, que la funcionalidad realizada actúa como esperábamos. Estos test se deben realizar preferiblemente en la misma rama en la cuál se hizo la funcionalidad.
+ 
 
 ### Conclusiones y trabajo futuro
 > Se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
