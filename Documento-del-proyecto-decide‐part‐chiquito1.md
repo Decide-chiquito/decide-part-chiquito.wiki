@@ -108,7 +108,7 @@ Los equipos decide-part-chiquito-1 y decide-part-chiquito-2 se han integrado y h
 ## Entorno de desarrollo
 El entorno de desarrollo que ha decidido usar el equipo decide-part-chiquito1 ha sido **Visual Studio Code** dado que todos estamos familiarizados con el mismo tras usarlo durante toda la carrera. Sin embargo, si hablamos de la manera en la que hemos utilizado Ubuntu, difiere un poco. Casi todos los miembros del grupo han instalado una partición con **Ubuntu 22.03 LTS**, pero el miembro Carlos Baquero Villena ha preferido utilizar **wsl2** (Windows Subsystem for Linux) dado que su ordenador no le permitía crear una partición con Ubuntu. Con respecto a la versión de **Python** usada, se ha instalado la recomendada a principio de curso **(Python 3.10)** dentro del entorno virtual que más adelante se explicará cómo instalar.
 
-En cuanto a las dependencias del proyecto, se encuentran registradas dentro del archivo **requirements.txt** que se encuentra en la carpeta raíz del proyecto. Para proteger las claves, hemos utilizado la librería **python-decouple** que garantiza que no se expongan los datos privados. Además, para poder hacer el despliegue mediante Docker, hemos utilizado la librería **whitenoise**, necesaria para la gestión de los archivos estáticos del proyecto dado que, usando únicamente Django, hemos tenido problemas para que Docker lo encontrara. Este es el contenido del archivo **requirements.txt**:
+En cuanto a las dependencias del proyecto, se encuentran registradas dentro del archivo **requirements.txt** que se encuentra en la carpeta raíz del proyecto. Para proteger las claves, hemos utilizado la librería **python-decouple** que garantiza que no se expongan los datos privados. Además, para poder hacer el despliegue mediante **Docker**, hemos utilizado la librería **whitenoise**, necesaria para la gestión de los archivos estáticos del proyecto dado que, usando únicamente Django, hemos tenido problemas para que Docker lo encontrara. Este es el contenido del archivo **requirements.txt**:
 
 * Django==4.1
 * pycryptodome==3.15.0
@@ -139,22 +139,24 @@ En cuanto a las dependencias del proyecto, se encuentran registradas dentro del 
 * python-decouple==3.8
 
 Para la instalación del sistema, debe seguir los siguientes pasos:
-1. Descargar e instalar un entorno de desarrollo (Visual Studio Code) y el sistema de control de versiones Git.
+1. Descargar e instalar un entorno de desarrollo **(Visual Studio Code)** y el sistema de control de versiones **Git**.
 2. Clonar el repositorio de decide-part-chiquito.
-3. Copiar el archivo **local_settings.example.py** que se encuentra en ./decide y renombrar a **local_settings.py** para configurar el proyecto para que sea posible lanzarlo en local.
-4. Crear un archivo .env en tres ubicaciones diferentes donde se encuentran las claves que no pueden ser expuestas en el archivo settings.py:
+3. Copiar el archivo **local_settings.example.py** que se encuentra en **./decide** y renombrar a **local_settings.py** para configurar el proyecto para que sea posible lanzarlo en local.
+4. Crear un archivo **.env** en tres ubicaciones diferentes donde se encuentran las claves que no pueden ser expuestas en el archivo **settings.py**:
   * ./decide
   * ./docker
   * ./vagrant/files
 5. Abrir la terminal y ejecutar el comando **./init.sh** en la carpeta raíz del repositorio clonado para realizar el proceso de construcción del sistema mediante un script que realiza las siguientes acciones:
-  *  Crea y activa un entorno virtual venv
-  *  Crea una base de datos postgres
-  *  Instala las dependencias del proyecto
-  *  Realiza las migraciones necesarias
-  *  Comprueba si pasa los test definidos y hace un análisis de cobertura del código
-  *  Popula la base de datos
+  *  Crea y activa un entorno virtual venv.
+  *  Crea una base de datos postgres.
+  *  Instala las dependencias del proyecto.
+  *  Realiza las migraciones necesarias.
+  *  Comprueba si pasa los test definidos y hace un análisis de cobertura del código.
+  *  Popula la base de datos.
   *  Levanta la aplicación.
 Si necesita acceso como administrador, puede usar como credenciales de administrador el usuario admin y contraseña admin para entrar al panel del administrador o puede ejecutar el comando **./manage.py createsuperuser** dentro de la carpeta **./decide** para crear un superusuario e iniciar sesión con él en la aplicación.
+
+Tras realizar todos los pasos, ya podrá levantar el proyecto y acceder a la url **localhost:8000** sin ningún problema.
 ## Ejercicio de propuesta de cambio
 
 ## Conclusiones y trabajo futuro
