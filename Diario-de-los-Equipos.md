@@ -139,27 +139,29 @@ Acuerdo 2023-07-02: Se ha acordado el día de grabación del video
 * Asignatura: Evolución y gestión de la configuración
 
 ### Miembros del grupo 
-> [Ramírez López, Juan Carlos](https://github.com/JuanCarlosRL) 
-> > NO TENGO FOTO
-
 
 > [Pérez Vázquez, Alejandro](https://github.com/alepervaz) 
 > > ![image](https://github.com/Decide-chiquito/decide-part-chiquito/assets/72869496/a3b061eb-575f-4241-b063-da7ef6160a75)
+
+
+> [Ramírez López, Juan Carlos](https://github.com/JuanCarlosRL) 
+> > NO TENGO FOTO
 
 
 > [Ruiz Porcel, Carmen](https://github.com/CarmenRuizPorcel)
 > > ![image](https://github.com/Decide-chiquito/decide-part-chiquito/assets/72869496/e258f700-203e-4e64-b625-e449ee7b226a)
 
 
+> [Santiago Félix, Alejandro](https://github.com/alesanfe)
+> > ![image](https://github.com/Decide-chiquito/decide-part-chiquito/assets/72869496/be2733d7-7e8d-461a-8ae8-5dd1af66253b)
+
+
 > [Santiago Sánchez, Sergio](https://github.com/sersansan2)
 > > ![image](https://github.com/Decide-chiquito/decide-part-chiquito/assets/72869496/1df9917a-d92b-46a2-8437-6c77d979b008)
 
+
 > [Vico Martín, María](https://github.com/marvicmar)
 > > ![image](https://github.com/Decide-chiquito/decide-part-chiquito/assets/72869496/562ab37f-87f6-4593-88c0-bbfb38ea07bd)
-
-
-> [Santiago Félix, Alejandro](https://github.com/alesanfe)
-> > ![image](https://github.com/Decide-chiquito/decide-part-chiquito/assets/72869496/be2733d7-7e8d-461a-8ae8-5dd1af66253b)
 
 
 
