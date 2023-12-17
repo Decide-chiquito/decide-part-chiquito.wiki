@@ -5,17 +5,28 @@
 * Asignatura: Evolución y gestión de la configuración
 
 ## Miembros del grupo 
-[Baquero Villena, Carlos](https://github.com/carloosbaquero)
+> [Baquero Villena, Carlos](https://github.com/carloosbaquero) 
 
-[Campano Galán, Alejandro](https://github.com/Alejandrocg024)
+> [Campano Galán, Alejandro](https://github.com/Alejandrocg024) 
+> > ![image](https://github.com/Decide-chiquito/decide-part-chiquito/assets/72875687/e863715f-1c49-4164-ab34-416e4caa0535)
 
-[Campos Garrido, Juan Jesús](https://github.com/jucamgar2)
 
-[Carretero Díaz, Antonio](https://github.com/antcardia)
+> [Campos Garrido, Juan Jesús](https://github.com/jucamgar2)
+> > ![image](https://github.com/Decide-chiquito/decide-part-chiquito/assets/72875687/fcbc25d7-b352-4b9d-844e-357510abb888)
 
-[Cortabarra Romero, David](https://github.com/davcorrom)
 
-[Mera Gómez, Pablo](https://github.com/PabloMera6)
+> [Carretero Díaz, Antonio](https://github.com/antcardia)
+> > 
+
+
+> [Cortabarra Romero, David](https://github.com/davcorrom)
+> > ![image](https://github.com/Decide-chiquito/decide-part-chiquito/assets/72875687/63f81afc-3d38-46ef-8498-f8f4522533a0)
+
+
+> [Mera Gómez, Pablo](https://github.com/PabloMera6)
+> > ![image](https://github.com/Decide-chiquito/decide-part-chiquito/assets/72875687/50d9d07c-dc8e-4a58-af21-0135f7e146e5)
+
+
 
 # Resumen de total de reuniones empleadas en el equipo
 Total de reuniones: 5
