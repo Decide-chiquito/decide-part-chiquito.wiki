@@ -1,6 +1,6 @@
 # decide-part-chiquito
 * Diario común para los grupos decide-part-chiquito1 y decide-part-chiquito2
-* grupo X (1, 2 o 3 según corresponda)
+* Grupo 2 (1, 2 o 3 según corresponda)
 * Curso escolar: 2023/2024
 * Asignatura: Evolución y gestión de la configuración
 
