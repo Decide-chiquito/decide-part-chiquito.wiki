@@ -1,7 +1,9 @@
 ¡Hola! Esta es la página de inicio de la wiki para el proyecto decide-part-chiquito. Aquí encontrarás información útil relacionada con nuestro proyecto.
 
 **Documentación del grupo decide-part-chiquito1**
-Consulta el [Diario del Equipo](https://github.com/Decide-chiquito/decide-part-chiquito/wiki/Diario-del-Equipo)
+* Consulta nuestro [Diario del Equipo](https://github.com/Decide-chiquito/decide-part-chiquito/wiki/Diario-del-equipo-decide%E2%80%90part%E2%80%90chiquito%E2%80%901)
+* Consulta nuestro [Documento del Proyecto](https://github.com/Decide-chiquito/decide-part-chiquito/wiki/Documento-del-proyecto)
 
 **Documentación del grupo decide-part-chiquito2**
-
+* Consulta nuestro [Diario del Equipo](https://github.com/Decide-chiquito/decide-part-chiquito/wiki/Diario-del-equipo-decide%E2%80%90part%E2%80%90chiquito%E2%80%902)
+* Consulta nuestro [Documento del Proyecto](https://github.com/Decide-chiquito/decide-part-chiquito/wiki/Documento-del-proyecto)
