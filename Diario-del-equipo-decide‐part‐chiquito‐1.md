@@ -16,7 +16,8 @@
 
 
 > [Carretero Díaz, Antonio](https://github.com/antcardia)
-> > 
+> > ![Foto Uni](https://github.com/Decide-chiquito/decide-part-chiquito/assets/72875624/c8e492c9-6a9d-420c-b650-6d84fc00ab99)
+
 
 
 > [Cortabarra Romero, David](https://github.com/davcorrom)
