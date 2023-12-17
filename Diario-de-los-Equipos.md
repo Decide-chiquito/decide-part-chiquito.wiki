@@ -4,7 +4,7 @@
 * Curso escolar: 2023/2024
 * Asignatura: Evolución y gestión de la configuración
 
-# Resumen de total de reuniones empleadas de forma general
+## Resumen de total de reuniones empleadas de forma general
 Total de reuniones: 4
 
 Total de reuniones presenciales: 1
@@ -15,8 +15,8 @@ Total de tiempo empleado en reuniones presenciales: 1 hora
 
 Total de tiempo empleado en reuniones virtuales: 4 horas
 
-# Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
-## ACTA 2023-01
+## Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
+### ACTA 2023-01
 
 Asistentes: Ambos grupos al completo
 
@@ -27,14 +27,14 @@ Acuerdo 2023-01-02: Se ha acordado la política de gestión del código que todo
 
 Acuerdo 2023-01-03: Se ha acordado la política de gestión de equipos que se seguirá
 
-## ACTA 2023-02
+### ACTA 2023-02
 Asistentes: Ambos grupos al completo
 
 Acuerdos tomados:
 
 Acuerdo 2023-02-01: Se han acordado todas las tareas iniciales y la repartición de estas mismas entre los dos grupos
 
-## ACTA 2023-03
+### ACTA 2023-03
 Asistentes: Ambos grupos al completo
 
 Acuerdos tomados:
@@ -47,7 +47,7 @@ Acuerdo 2023-03-03: Se ha acordado la política de integración continua que se 
 
 Acuerdo 2023-03-04: Se ha acrodado que tras el segundo milestone se modificará la política de integración continua, ya que cambiaremos el workflow
 
-## ACTA 2023-04
+### ACTA 2023-04
 Asistentes: Ambos grupos al completo
 
 Acuerdos tomados:
@@ -63,7 +63,7 @@ Acuerdo 2023-04-03: Se ha acordado la nueva política de integración continua
 * Curso escolar: 2023/2024
 * Asignatura: Evolución y gestión de la configuración
 
-## Miembros del grupo 
+### Miembros del grupo 
 > [Baquero Villena, Carlos](https://github.com/carloosbaquero) 
 
 > [Campano Galán, Alejandro](https://github.com/Alejandrocg024) 
@@ -77,10 +77,6 @@ Acuerdo 2023-04-03: Se ha acordado la nueva política de integración continua
 > [Carretero Díaz, Antonio](https://github.com/antcardia)
 > > ![Foto Uni peque](https://github.com/Decide-chiquito/decide-part-chiquito/assets/72875624/39414dba-2237-4ed6-9317-051b9ca6a507)
 
-
-
-
-
 > [Cortabarra Romero, David](https://github.com/davcorrom)
 > > ![image](https://github.com/Decide-chiquito/decide-part-chiquito/assets/72875687/63f81afc-3d38-46ef-8498-f8f4522533a0)
 
@@ -90,7 +86,7 @@ Acuerdo 2023-04-03: Se ha acordado la nueva política de integración continua
 
 
 
-# Resumen de total de reuniones empleadas en el equipo
+## Resumen de total de reuniones empleadas en el equipo
 Total de reuniones: 5
 
 Total de reuniones presenciales: 2
@@ -101,26 +97,26 @@ Total de tiempo empleado en reuniones presenciales: 2 horas
 
 Total de tiempo empleado en reuniones virtuales: 3 horas
 
-# Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
-## ACTA 2023-05
+## Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
+### ACTA 2023-05
 
-Asistentes: Antonio, Juan Jesús, Pablo, Carlos, Alejandro y David
+Asistentes: miembros del decide-part-chiquito-1
 
 Acuerdos tomados:
 
 Acuerdo 2023-05-01: Se han repartido entre los integrantes las tareas correspondientes al grupo tras la reunión general 
 
-## ACTA 2023-06
+### ACTA 2023-06
 
-Asistentes: Antonio, Juan Jesús, Pablo, Carlos, Alejandro y David
+Asistentes: miembros del decide-part-chiquito-1
 
 Acuerdos tomados:
 
 Acuerdo 2023-06-01: Se han repartido entre los integrantes las tareas que le pertenecen al grupo tras el milestone 2
 
-## ACTA 2023-07
+### ACTA 2023-07
 
-Asistentes: Antonio, Juan Jesús, Pablo, Carlos, Alejandro y David
+Asistentes: miembros del decide-part-chiquito-1
 
 Acuerdos tomados:
 
