@@ -98,8 +98,55 @@ Los equipos decide-part-chiquito-1 y decide-part-chiquito-2 se han integrado y h
 > Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
 
 ### Visión global del proceso de desarrollo 
-> (1.500 palabras aproximadamente)
-> Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 
+Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
+La finalidad de este apartado es mostrar le proceso que se ha seguido que se ha seguido para implementar cambios en el proyecto. Enlazando el proceso con las herramientas y se podrán un ejemplo de un cambio para mostrar como abordaríamos el desarrollo de dicho cambio hasta llevarlo a producción. 
+En primer lugar, antes de empezar a pensar en proponer y en hacer cambios, decidimos reunirnos para tomar dos decisiones importantes como serían la política de gestión de equipos y la política de gestión del código donde se definió como se usaría el repositorio de código (el mismo para ambos equipos), la estrategia de ramificación (gitflow) , la política de commits (conventional commits) y como se integrarían los cambios (las pull request a develop necesitan una aprobación y a master necesitan dos). 
+
+Posteriormente, tras el primer milestone, los equipos que colaboraríamos decidimos hacer una reunión para repartirnos los subsistemas de la aplicación entre los dos grupos, para que cada grupo propusiese cambios en los subsistemas que le correspondiesen. En esta reunión también se definieron.
+Una vez repartidos los subsistemas cada equipo propuso un conjunto de posibles cambios como podrían ser el inicio de sesión con certificado digital, la reutilización de censo, la traducción, hacer las interfaces responsive etc. Siempre teniendo en cuenta las dependencias que podrían tener unas tareas con otras. 
+
+Tras proponer y repartir las tareas, aun no se podía empezar a desarrollar cambios ya que faltaban algunos aspectos importantes por definir y tratar, por lo que ambos grupos decidimos volver a reunirnos para tratar estos aspectos. En la reunión se acordaron la política de pruebas y automatización de las mismas, la política de integración continua que se utilizaría inicialmente en el proyecto, la política de despliegue y entrega y la política de gestión de las incidencias.
+
+Tras todos esto sucesos, ya podíamos empezar a poner en práctica el proceso para implementar los cambios, por lo tanto, ahora pasaremos a comentarlo.
+El proceso de desarrollo comienza cuando se identifica un cambio o una incidencia, tras la identificación hay que crear una issue en Git Hub y hay que añadirla al listado de incidencias que tenemos en Google drive, quien la identifica además tiene que rellenar campos como el tipo y la descripción. Posteriormente se suele comunicar por el grupo y una vez todos somos conscientes del nuevo cambio, evaluamos el impacto que puede tener el mismo, ya que puede que el nuevo cambio afecte alguna implementación que se esté llevando a cabo en el momento.
+
+Si el cambio es una nueva funcionalidad, adicionalmente se creará otra issue y se registrará en Google drive, esta issue será para que alguien implemente pruebas sobre la nueva funcionalidad que se va a desarrollar una vez esta está lista.
+
+Tras ver el impacto del cambio se determina cual es la urgencia con la que se debe aplicar el cambio, se asigna al cambio un responsable de desarrollarlo y un supervisor para que ayude al responsable si le surge alguna duda en el proceso de desarrollo.
+
+Cuando el responsable de desarrollar el cambio creará una rama a partir de la rama develop del tipo del que sea el cambio, puede ser feat, fix o test. Tras esto, se puede empezar a trabajar en el cambio y cuando el responsable crea que ya lo tiene completamente implementado realizará los commits necesarios siguiendo la política de conventional commit, para posteriormente subir los cambios al repositorio remoto.
+
+Una vez que los cambios están en el repositorio remoto, se creará una pull request para unir estos cambios a develop, en la pull resquest se ejecutarán automáticamente varias comprobaciones, se ejecutarán los test y se comprobará que todos se ejecutan correctamente por lo que la aplicación se comporta como se espera, además se ejecutarán análisis sobre la cobertura de las pruebas, se ejecutará una comprobación sobre la compatibilidad de las dependencias y varios análisis estáticos sobre la calidad del código como los de codacy, o Qodana. Una pull request no podrá ser aceptada si los test no se ejecutan correctamente. Respecto a la calidad del código no se ha propuesto ninguna restricción para aceptar una pull request, pero en la mayoría de los casos si se añaden más de 20 issues a codacy en una pull request, solemos solicitar que se arreglen esas nuevas issues.
+
+Una vez se han ejecutado todas las comprobaciones automáticas y el revisor determina que se han pasado, el revisor procede a analizar el código para dar su visto bueno. Si da el visto bueno, aprobará el cambio y lo integrará con la rama develop.
+
+Una vez el código ya está en la rama develop, se lanza un workflow que construirá la aplicación y ejecutará los test, si por algún casual no se ejecutan correctamente, es porque el cambio al ser integrado ha sido incompatible con algo, por lo tanto, se crea una nueva issue para corregir el fallo que se halla producido y devolver la aplicación a su correcto funcionamiento.
+
+Si los test se ejecutan correctamente y el cambio no se trataba de una nueva funcionalidad, el proceso de desarrollo del cambio ha terminado.
+En el caso en el que los test se ejecuten correctamente y de que el cambio se trate de una nueva funcionalidad, se continuará con el proceso, por lo tanto, se asignará un responsable y un supervisor a la issue que se creo anteriormente para hacer pruebas a la nueva funcionalidad. Normalmente se intentará que el responsable de realizar las pruebas no sea la misma persona que ha desarrollado la funcionalidad ya que por experiencia sabemos que detectamos más fallos cuando la funcionalidad que estamos probando no la hemos desarrollado nosotros mismos.
+
+Una vez que ya hay un responsable para realizar las pruebas, comienza el proceso de realización de pruebas, las pruebas se realizan en la mima rama que se implemento la funcionalidad y se suben con un conventional commit que en este caso tendrá el tipo test.
+
+Una vez que están terminadas las pruebas y se han hecho los commits, se suben al repositorio remoto y allí se vuelven a hacer las mismas comprobaciones que se explicaron anteriormente. Y si se pasan y el revisor lo cree oportuno, se integra el código en develop.
+
+De nuevo, se vuelve a esperar a que las comprobaciones sobre la rama develop se ejecuten correctamente y si es el caso, el proceso de desarrollo de un cambio ha acabado.
+
+Cuando se crea conveniente por todos los integrantes de ambos equipos o cuando se acerque un milestone se lanzará una reléase y los cambios pasarán a estar en producción. El proceso para lanzar los cambios es el siguiente:
+
+Se crea una rama de reléase y en ella se comprueba de manera informal que todo funciona correctamente y además se lanzan las pruebas. Si todo funciona correctamente, se crea la Tag del lanzamiento que en nuestro caso sigue las siguientes reglas:
+
+Para cada hito del proyecto se hará un lanzamiento que contendrá una versión, siguiendo el formato X.Y.Z.
+Solo tendrán versión los lanzamientos.
+
+•	La X identificará al lanzamiento, por ejemplo 1 significa que es el primer lanzamiento.
+•	La Y identificará si tras hacer el lanzamiento se ha añadido alguna pequeña funcionalidad.
+•	La Z se aumentará si se hace alguna corrección sobre lo ya lanzado en la versión.
+
+Y tras crear la tag, se sube al repositorio remoto y en el se hace una pull request hacia master, esta pull request deberá ser aceptada por dos personas y en ella también se harán las comprobaciones anteriormente mencionadas. Una vez se pasan todas las comprobaciones, se integran los cambios. Tras que los cambios estén integrados en la rama principal, el workflow que comprueba los test se volverá a ejecutar y nos dirá si todo sigue funcionando correctamente, además se ejecutará un workflow adicional que generará un changelog con respecto al anterior lanzamiento.
+
+Posteriormente se mostrará un ejemplo para que el proceso se pueda entender más adecuadamente.
+
+
 
 ### Entorno de desarrollo 
 El entorno de desarrollo que ha decidido usar el equipo decide-part-chiquito1 ha sido **Visual Studio Code** dado que todos estamos familiarizados con el mismo tras usarlo durante toda la carrera. Sin embargo, si hablamos de la manera en la que hemos utilizado Ubuntu, difiere un poco. Casi todos los miembros del grupo han instalado una partición con **Ubuntu 22.03 LTS**, pero el miembro Carlos Baquero Villena ha preferido utilizar **wsl2** (Windows Subsystem for Linux) dado que su ordenador no le permitía crear una partición con Ubuntu. Con respecto a la versión de **Python** usada, se ha instalado la recomendada a principio de curso **(Python 3.10)** dentro del entorno virtual que más adelante se explicará cómo instalar.
