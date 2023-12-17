@@ -47,6 +47,8 @@ Acuerdo 2023-03-03: Se ha acordado la política de integración continua que se 
 
 Acuerdo 2023-03-04: Se ha acrodado que tras el segundo milestone se modificará la política de integración continua, ya que cambiaremos el workflow
 
+Acuerdo 2023-03-01: Se ha acordado la política de gestión de las incidencias
+
 ### ACTA 2023-04
 Asistentes: Ambos grupos al completo
 
