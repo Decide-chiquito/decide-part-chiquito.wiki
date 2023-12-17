@@ -121,17 +121,18 @@ Para la instalación del sistema, debe seguir los siguientes pasos:
 2. Clonar el repositorio de decide-part-chiquito.
 3. Copiar el archivo **local_settings.example.py** que se encuentra en **./decide** y renombrar a **local_settings.py** para configurar el proyecto para que sea posible lanzarlo en local.
 4. Crear un archivo **.env** en tres ubicaciones diferentes donde se encuentran las claves que no pueden ser expuestas en el archivo **settings.py**:
-  * ./decide
-  * ./docker
-  * ./vagrant/files
+  * * ./decide
+  * * ./docker
+  * * ./vagrant/files
 5. Abrir la terminal y ejecutar el comando **./init.sh** en la carpeta raíz del repositorio clonado para realizar el proceso de construcción del sistema mediante un script que realiza las siguientes acciones:
-  *  Crea y activa un entorno virtual venv.
-  *  Crea una base de datos postgres.
-  *  Instala las dependencias del proyecto.
-  *  Realiza las migraciones necesarias.
-  *  Comprueba si pasa los test definidos y hace un análisis de cobertura del código.
-  *  Popula la base de datos.
-  *  Levanta la aplicación.
+  * * Crea y activa un entorno virtual venv.
+  * * Crea una base de datos postgres.
+  * * Instala las dependencias del proyecto.
+  * * Realiza las migraciones necesarias.
+  * * Comprueba si pasa los test definidos y hace un análisis de cobertura del código.
+  * *  Popula la base de datos.
+  * *  Levanta la aplicación.
+
 Si necesita acceso como administrador, puede usar como credenciales de administrador el usuario admin y contraseña admin para entrar al panel del administrador o puede ejecutar el comando **./manage.py createsuperuser** dentro de la carpeta **./decide** para crear un superusuario e iniciar sesión con él en la aplicación.
 
 Tras realizar todos los pasos, ya podrá levantar el proyecto y acceder a la url **localhost:8000** sin ningún problema.
