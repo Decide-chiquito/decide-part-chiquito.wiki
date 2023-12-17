@@ -127,3 +127,52 @@ Acuerdo 2023-07-01: Se ha acordado cómo se grabará el video para la entrega
 Acuerdo 2023-07-02: Se ha acordado el día de grabación del video
 
 # decide-part-chiquito-2
+
+* Grupo 2
+* Curso escolar: 2023/2024
+* Asignatura: Evolución y gestión de la configuración
+
+### Miembros del grupo 
+> [Ramírez López, Juan Carlos](https://github.com/JuanCarlosRL) 
+> > NO TENGO FOTO
+
+
+> [Pérez Vázquez, Alejandro](https://github.com/alepervaz) 
+> > NO TENGO FOTO
+
+
+> [Ruiz Porcel, Carmen](https://github.com/CarmenRuizPorcel)
+> > ![image](https://github.com/Decide-chiquito/decide-part-chiquito/assets/72869496/e258f700-203e-4e64-b625-e449ee7b226a)
+
+
+> [Santiago Sánchez, Sergio](https://github.com/sersansan2)
+> > ![image](https://github.com/Decide-chiquito/decide-part-chiquito/assets/72869496/1df9917a-d92b-46a2-8437-6c77d979b008)
+
+> [Vico Martín, María](https://github.com/marvicmar)
+> > ![image](https://github.com/Decide-chiquito/decide-part-chiquito/assets/72869496/562ab37f-87f6-4593-88c0-bbfb38ea07bd)
+
+
+> [Santiago Félix, Alejandro](https://github.com/alesanfe)
+> > ![image](https://github.com/Decide-chiquito/decide-part-chiquito/assets/72869496/be2733d7-7e8d-461a-8ae8-5dd1af66253b)
+
+
+
+## Resumen de total de reuniones empleadas en el equipo
+Total de reuniones: 
+
+Total de reuniones presenciales: Z
+
+Total de reuniones virtuales: W
+
+Total de tiempo empleado en reuniones presenciales: X horas
+
+Total de tiempo empleado en reuniones virtuales: Y horas
+
+## Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
+### ACTA 2023-0N
+
+Asistentes: 
+
+Acuerdos tomados:
+
+Acuerdo 2023-0N-0M: 
