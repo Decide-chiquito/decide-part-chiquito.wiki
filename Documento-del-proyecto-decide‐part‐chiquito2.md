@@ -12,6 +12,26 @@ Tenga en cuenta los siguientes comentarios generales:
 
 * Siempre diferencie claramente las secciones y subsecciones y para ello use etiquetas de encabezado como las que se disponen en los lenguajes tipo _markdown_
 
+# decide-part-chiquito2
+* Grupo 2
+* Curso escolar: 2023/2024
+* Asignatura: Evolución y gestión de la configuración
+## Miembros del equipo
+
+| Miembro | Implicación |
+| ------------- | ------------- |
+| [Pérez Vázquez, Alejandro](https://github.com/alepervaz)  | [10] |
+| [Ramírez López, Juan Carlos](https://github.com/JuanCarlosRL)    | [10] |
+| [Ruiz Porcel, Carmen](https://github.com/CarmenRuizPorcel) | [10] |
+| [Santiago Félix, Alejandro](https://github.com/alesanfe) | [10] |
+| [Santiago Sánchez, Sergio](https://github.com/sersansan2) | [10] |
+| [Vico Martín, María](https://github.com/marvicmar) | [10] |
+
+## Enlaces de interés:
+* [repositorio de código](https://github.com/Decide-chiquito/decide-part-chiquito.git) 
+* [sistema desplegado](https://decide-part-chiquito.onrender.com/) 
+* [documentación generada con los distintos procesos](https://github.com/Decide-chiquito/decide-part-chiquito/tree/master/doc)
+
 # Apartados del documento 
 
 El documento del proyecto tendrá (al menos) que sintetizar los siguientes apartados:
@@ -34,6 +54,15 @@ La tabla contiene la información de cada miembro del proyecto y el total de la 
   * Test: solo contar los test realizados por el equipo nuevos
   * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
   * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
+
+Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
+------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
+[Pérez Vázquez, Alejandro](https://github.com/alepervaz) | HH | XX | YY | ZZ | II | Descripción breve 
+[Ramírez López, Juan Carlos](https://github.com/JuanCarlosRL) | HH | XX | YY | ZZ | II | Descripción breve 
+[Ruiz Porcel, Carmen](https://github.com/CarmenRuizPorcel) | HH | XX | YY | ZZ | II | Descripción breve 
+[Santiago Félix, Alejandro](https://github.com/alesanfe) | HH | XX | YY | ZZ | II | Descripción breve 
+[Santiago Sánchez, Sergio](https://github.com/sersansan2) | HH | XX | YY | ZZ | II | Descripción breve 
+[Vico Martín, María](https://github.com/marvicmar) | HH | XX | YY | ZZ | II | Descripción breve 
 
 ### Integración con otros equipos
 Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración: 
