@@ -12,6 +12,27 @@
 
 > * Siempre diferencie claramente las secciones y subsecciones y para ello use etiquetas de encabezado como las que se disponen en los lenguajes tipo _markdown_
 
+# decide-part-chiquito1
+* Grupo 2
+* Curso escolar: 2023/2024
+* Asignatura: Evolución y gestión de la configuración
+## Miembros del equipo
+
+| Miembro | Implicación |
+| ------------- | ------------- |
+| [Baquero Villena, Carlos](https://github.com/carloosbaquero)  | [10] |
+| [Campano Galán, Alejandro](https://github.com/Alejandrocg024)   | [10] |
+| [Campos Garrido, Juan Jesús](https://github.com/jucamgar2) | [10] |
+| [Carretero Díaz, Antonio](https://github.com/antcardia) | [10] |
+| [Cortabarra Romero, David](https://github.com/davcorrom) | [10] |
+| [Mera Gómez, Pablo](https://github.com/PabloMera6) | [10] |
+
+## Enlaces de interés:
+* [repositorio de código](https://github.com/Decide-chiquito/decide-part-chiquito.git) 
+* [sistema desplegado](https://decide-part-chiquito.onrender.com/) 
+* [documentación generada con los distintos procesos](https://github.com/Decide-chiquito/decide-part-chiquito/tree/master/doc)
+
+
 # Apartados del documento 
 
 > El documento del proyecto tendrá (al menos) que sintetizar los siguientes apartados:
