@@ -2,8 +2,10 @@
 
 **Documentación del grupo decide-part-chiquito1**
 * Consulta nuestro [Diario del Equipo](https://github.com/Decide-chiquito/decide-part-chiquito/wiki/Diario-del-equipo-decide%E2%80%90part%E2%80%90chiquito%E2%80%901)
-* Consulta nuestro [Documento del Proyecto](https://github.com/Decide-chiquito/decide-part-chiquito/wiki/Documento-del-proyecto)
+* Consulta nuestro [Documento del Proyecto](https://github.com/Decide-chiquito/decide-part-chiquito/wiki/Documento-del-proyecto-decide%E2%80%90part%E2%80%90chiquito1)
 
 **Documentación del grupo decide-part-chiquito2**
 * Consulta nuestro [Diario del Equipo](https://github.com/Decide-chiquito/decide-part-chiquito/wiki/Diario-del-equipo-decide%E2%80%90part%E2%80%90chiquito%E2%80%902)
-* Consulta nuestro [Documento del Proyecto](https://github.com/Decide-chiquito/decide-part-chiquito/wiki/Documento-del-proyecto)
+* Consulta nuestro [Documento del Proyecto](https://github.com/Decide-chiquito/decide-part-chiquito/wiki/Documento-del-proyecto-decide%E2%80%90part%E2%80%90chiquito2)
+
+Para finalizar, puedes consultar también nuestro [Diario general de los equipos](https://github.com/Decide-chiquito/decide-part-chiquito/wiki/Diario-de-los-Equipos)
