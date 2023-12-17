@@ -1,6 +1,8 @@
 
 # decide-part-chiquito-1
-Grupo 1 
+* Grupo 2
+* Curso escolar: 2023/2024
+* Asignatura: Evolución y gestión de la configuración
 
 ## Miembros del grupo 
 [Baquero Villena, Carlos](https://github.com/carloosbaquero)
@@ -41,9 +43,7 @@ Asistentes: Antonio, Juan Jesús, Pablo, Carlos, Alejandro y David
 
 Acuerdos tomados:
 
-Acuerdo 2023-05-01: Se han repartido entre los integrantes las tareas que le pertenecen al grupo tras el milestone 2
-
-Acuerdo 2023-05-02: Se ha acordado 
+Acuerdo 2023-06-01: Se han repartido entre los integrantes las tareas que le pertenecen al grupo tras el milestone 2
 
 ## ACTA 2023-07
 
@@ -51,6 +51,6 @@ Asistentes: Antonio, Juan Jesús, Pablo, Carlos, Alejandro y David
 
 Acuerdos tomados:
 
-Acuerdo 2023-05-01: Se ha acrodado como se grabará el video para la entrega
+Acuerdo 2023-07-01: Se ha acordado cómo se grabará el video para la entrega
 
-Acuerdo 2023-05-02: Se ha acordado el día de grabación del video
+Acuerdo 2023-07-02: Se ha acordado el día de grabación del video
