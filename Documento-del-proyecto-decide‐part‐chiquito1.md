@@ -106,24 +106,54 @@ Los equipos decide-part-chiquito-1 y decide-part-chiquito-2 se han integrado y h
 ## Visión global del proceso de desarrollo
 
 ## Entorno de desarrollo
-El entorno de desarrollo que ha decidido usar el equipo decide-part-chiquito1 ha sido Visual Studio Code dado que todos estamos familiarizados con el mismo tras usarlo durante toda la carrera. Sin embargo, si hablamos de la manera en la que hemos utilizado Ubuntu, difiere un poco. Casi todos los miembros del grupo han instalado una partición con Ubuntu 22.03 LTS, pero el miembro Carlos Baquero Villena ha preferido utilizar wsl2 (Windows Subsystem for Linux). Con respecto a la versión de Python usada, se ha instalado la recomendada a principio de curso (Python 3.10) dentro del entorno virtual que más adelante se explicará cómo instalar. En cuanto a las dependencias del proyecto, se encuentran registradas dentro del archivo requirements.txt que se encuentra en la carpeta raíz del proyecto. Para proteger las claves
+El entorno de desarrollo que ha decidido usar el equipo decide-part-chiquito1 ha sido **Visual Studio Code** dado que todos estamos familiarizados con el mismo tras usarlo durante toda la carrera. Sin embargo, si hablamos de la manera en la que hemos utilizado Ubuntu, difiere un poco. Casi todos los miembros del grupo han instalado una partición con **Ubuntu 22.03 LTS**, pero el miembro Carlos Baquero Villena ha preferido utilizar **wsl2** (Windows Subsystem for Linux) dado que su ordenador no le permitía crear una partición con Ubuntu. Con respecto a la versión de **Python** usada, se ha instalado la recomendada a principio de curso **(Python 3.10)** dentro del entorno virtual que más adelante se explicará cómo instalar.
+
+En cuanto a las dependencias del proyecto, se encuentran registradas dentro del archivo **requirements.txt** que se encuentra en la carpeta raíz del proyecto. Para proteger las claves, hemos utilizado la librería **python-decouple** que garantiza que no se expongan los datos privados. Además, para poder hacer el despliegue mediante Docker, hemos utilizado la librería **whitenoise**, necesaria para la gestión de los archivos estáticos del proyecto dado que, usando únicamente Django, hemos tenido problemas para que Docker lo encontrara. Este es el contenido del archivo **requirements.txt**:
+
+* Django==4.1
+* pycryptodome==3.15.0
+* djangorestframework==3.14.0
+* django-cors-headers==3.13.0
+* requests==2.28.1
+* django-filter==22.1
+* psycopg2==2.9.4
+* coverage==6.5.0
+* jsonnet==0.18.0
+* django-nose==1.4.6
+* django-rest-swagger==2.2.0
+* selenium==4.7.2
+* django-unfold==0.16.0
+* locust==2.17.0
+* webdriver-manager==4.0.1
+* dj-database-url==2.1.0
+* pynose==1.4.8
+* whitenoise==6.5.0
+* gunicorn==21.2.0
+* django-livereload-server==0.5
+* django-admin-autocomplete-filter==0.7.1
+* social-auth-app-django==5.4.0
+* django-user-agents==0.4.0
+* django-extensions==3.2.3
+* django-auditlog==2.3.0
+* cryptography==41.0.7
+* python-decouple==3.8
 
 Para la instalación del sistema, debe seguir los siguientes pasos:
 1. Descargar e instalar un entorno de desarrollo (Visual Studio Code) y el sistema de control de versiones Git.
 2. Clonar el repositorio de decide-part-chiquito.
 3. Copiar el archivo **local_settings.example.py** que se encuentra en ./decide y renombrar a **local_settings.py** para configurar el proyecto para que sea posible lanzarlo en local.
 4. Crear un archivo .env en tres ubicaciones diferentes donde se encuentran las claves que no pueden ser expuestas en el archivo settings.py:
-* * ./decide
-* * ./docker
-* * ./vagrant/files
+  * ./decide
+  * ./docker
+  * ./vagrant/files
 5. Abrir la terminal y ejecutar el comando **./init.sh** en la carpeta raíz del repositorio clonado para realizar el proceso de construcción del sistema mediante un script que realiza las siguientes acciones:
-* *  Crea y activa un entorno virtual venv
-* *  Crea una base de datos postgres
-* *  Instala las dependencias del proyecto
-* *  Realiza las migraciones necesarias
-* *  Comprueba si pasa los test definidos y hace un análisis de cobertura del código
-* *  Popula la base de datos
-* *  Levanta la aplicación.
+  *  Crea y activa un entorno virtual venv
+  *  Crea una base de datos postgres
+  *  Instala las dependencias del proyecto
+  *  Realiza las migraciones necesarias
+  *  Comprueba si pasa los test definidos y hace un análisis de cobertura del código
+  *  Popula la base de datos
+  *  Levanta la aplicación.
 Si necesita acceso como administrador, puede usar como credenciales de administrador el usuario admin y contraseña admin para entrar al panel del administrador o puede ejecutar el comando **./manage.py createsuperuser** dentro de la carpeta **./decide** para crear un superusuario e iniciar sesión con él en la aplicación.
 ## Ejercicio de propuesta de cambio
 
