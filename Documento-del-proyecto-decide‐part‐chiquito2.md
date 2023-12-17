@@ -63,6 +63,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 [Santiago Félix, Alejandro](https://github.com/alesanfe) | HH | XX | YY | ZZ | II | Descripción breve 
 [Santiago Sánchez, Sergio](https://github.com/sersansan2) | HH | XX | YY | ZZ | II | Descripción breve 
 [Vico Martín, María](https://github.com/marvicmar) | HH | XX | YY | ZZ | II | Descripción breve 
+**TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
 
 ### Integración con otros equipos
 Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración: 
