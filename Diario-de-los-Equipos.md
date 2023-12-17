@@ -138,7 +138,7 @@ Acuerdo 2023-07-02: Se ha acordado el día de grabación del video
 
 
 > [Pérez Vázquez, Alejandro](https://github.com/alepervaz) 
-> > NO TENGO FOTO
+> > ![image](https://github.com/Decide-chiquito/decide-part-chiquito/assets/72869496/a3b061eb-575f-4241-b063-da7ef6160a75)
 
 
 > [Ruiz Porcel, Carmen](https://github.com/CarmenRuizPorcel)
