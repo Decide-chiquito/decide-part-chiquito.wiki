@@ -94,9 +94,6 @@ Los equipos decide-part-chiquito-1 y decide-part-chiquito-2 se han integrado y h
 > Se sintetizará de un vistazo lo hecho en el trabajo y los datos fundamentales. Se usarán palabras para resumir el proyecto presentado. Contendrá, al menos la siguiente información: 
 
 ### Descripción del sistema 
-> (1.500 palabras aproximadamente)
-> Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
-
 En este apartado, trataremos de comentar de forma detallada una descripción del sistema en el que hemos trabajado. Para ello, trataremos de realizar una descripción de todos los componentes del sistema tanto técnica como funcional y las relaciones que tienen los mismos. Para finalizar, trataremos de enumerar detalladamente todos los cambios que hemos realizado.
 
 Nuestro sistema trata de una plataforma de voto electrónico llamada Decide, un sistema desarrollado para la asignatura Evaluación y Gestión de la Configuración  al que vamos a aplicarle ciertos incrementos funcionales para tratar de adaptarlo a nuestras necesidades.
@@ -172,7 +169,6 @@ A continuación, se detallará todos los cambios que hemos desarrollado los miem
 * **Tests**: Se han realizado todas las pruebas correspondientes a las funcionalidades que hemos realizado, con el objetivo de mantener la cobertura de pruebas de la aplicación en un 80-90% y que se prueben correctamente todos los incrementos realizados.
 
 ### Visión global del proceso de desarrollo 
-Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 La finalidad de este apartado es mostrar le proceso que se ha seguido que se ha seguido para implementar cambios en el proyecto. Enlazando el proceso con las herramientas y se podrán un ejemplo de un cambio para mostrar como abordaríamos el desarrollo de dicho cambio hasta llevarlo a producción. 
 En primer lugar, antes de empezar a pensar en proponer y en hacer cambios, decidimos reunirnos para tomar dos decisiones importantes como serían la política de gestión de equipos y la política de gestión del código donde se definió como se usaría el repositorio de código (el mismo para ambos equipos), la estrategia de ramificación (gitflow) , la política de commits (conventional commits) y como se integrarían los cambios (las pull request a develop necesitan una aprobación y a master necesitan dos). 
 
