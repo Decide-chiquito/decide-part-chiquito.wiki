@@ -70,7 +70,7 @@ Acuerdo 2023-04-03: Se ha acordado la nueva política de integración continua
 
 ### Miembros del grupo 
 > [Baquero Villena, Carlos](https://github.com/carloosbaquero) 
-> > ![image](https://github.com/Decide-chiquito/decide-part-chiquito/assets/72875694/4f86657c-17aa-4f6c-bd0e-bd90f033d9b4)
+> > <img width="130" alt="WhatsApp Image 2023-12-18 at 20 25 01" src="https://github.com/Decide-chiquito/decide-part-chiquito/assets/72875694/1abe4940-b1ac-4feb-8f09-56be0e9baed6">
 
 
 > [Campano Galán, Alejandro](https://github.com/Alejandrocg024) 
