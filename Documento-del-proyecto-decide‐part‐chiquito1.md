@@ -20,12 +20,12 @@
 
 | Miembro | Implicación |
 | ------------- | ------------- |
-| [Baquero Villena, Carlos](https://github.com/carloosbaquero)  | [10] |
-| [Campano Galán, Alejandro](https://github.com/Alejandrocg024)   | [10] |
-| [Campos Garrido, Juan Jesús](https://github.com/jucamgar2) | [10] |
-| [Carretero Díaz, Antonio](https://github.com/antcardia) | [10] |
-| [Cortabarra Romero, David](https://github.com/davcorrom) | [10] |
-| [Mera Gómez, Pablo](https://github.com/PabloMera6) | [10] |
+| [Baquero Villena, Carlos](https://github.com/carloosbaquero)  | 10 |
+| [Campano Galán, Alejandro](https://github.com/Alejandrocg024)   | 10 |
+| [Campos Garrido, Juan Jesús](https://github.com/jucamgar2) | 10 |
+| [Carretero Díaz, Antonio](https://github.com/antcardia) | 10 |
+| [Cortabarra Romero, David](https://github.com/davcorrom) | 10 |
+| [Mera Gómez, Pablo](https://github.com/PabloMera6) | 10 |
 
 ## Enlaces de interés:
 * [repositorio de código](https://github.com/Decide-chiquito/decide-part-chiquito.git) 
