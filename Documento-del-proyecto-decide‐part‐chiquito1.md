@@ -1,17 +1,3 @@
-> El documento del proyecto debe ser un documento que sintetice los aspectos del proyecto elegido para su desarrollo con respecto a los temas vistos en clases. 
-
-> Debe tener claramente identificados los nombres y apellidos de cada componente, grupo al que pertenecen (1, 2, o 3 mañana o tarde), curso académico, nombre del proyecto (seguir la política de nombres). Use este [[modelo de portada]] para el documento del proyecto y alójelo en su repositorio o en una página del [wiki](https://1984.lsi.us.es/wiki-egc/) de la asignatura.  
-
-> Debe ser un documento elaborado en formato [wiki]. 
-
-> Debe ser un documento presentado de manera profesional guardando la forma en los estilos y contenidos y con el máximo nivel de rigor académico y profesional.
-
-> Este curso se recomienda que el documento se aloje o bien en el [wiki de la asignatura](https://1984.lsi.us.es/wiki-egc/) o bien en el repositorio del proyecto usando para ello el lenguaje de [markdown](https://guides.github.com/features/mastering-markdown/) que ofrece github. 
-
-> Tenga en cuenta los siguientes comentarios generales: 
-
-> * Siempre diferencie claramente las secciones y subsecciones y para ello use etiquetas de encabezado como las que se disponen en los lenguajes tipo _markdown_
-
 # decide-part-chiquito1
 * Grupo 2
 * Curso escolar: 2023/2024
@@ -35,25 +21,7 @@
 
 # Apartados del documento 
 
-> El documento del proyecto tendrá (al menos) que sintetizar los siguientes apartados:
-
 ### Indicadores del proyecto
-> (_debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces_)
-
-> Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
-> ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-> [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
-> [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
-> [Apellidos, nombre](https://github.com/nombredeusuariodegithub) | HH | XX | YY | ZZ | II | Descripción breve 
-> **TOTAL** | tHH  | tXX | tYY | tZZ | tII | Descripción breve 
-
-> La tabla contiene la información de cada miembro del proyecto y el total de la siguiente forma: 
->   * Horas: número de horas empleadas en el proyecto
->   * Commits: solo contar los commits hechos por miembros del equipo, no lo commits previos
->   * LoC (líneas de código): solo contar las líneas producidas por el equipo y no las que ya existían o las que se producen al incluir código de terceros
->   * Test: solo contar los test realizados por el equipo nuevos
->   * Issues: solo contar las issues gestionadas dentro del proyecto y que hayan sido gestionadas por el equipo
->   * Incremento: principal incremento funcional del que se ha hecho cargo el miembro del proyecto
 
 Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento
  -- | -- | -- | -- | -- | -- | -- 
@@ -63,7 +31,7 @@ Miembro del equipo | Horas | Commits | LoC | Test | Issues | Incremento
 [Carretero Díaz, Antonio](https://github.com/antcardia) | 66 | 21 | 368 | 15 | 7 | Me he encargado de implementar el inicio de sesión con Google a partir de la API de Google y, posteriormente, he implementado un nuevo método de recuento de votos que no estaba incluido en las recomendaciones (método webster) donde se tienen que introducir los escaños a repartir y, finalmente, te devuelve el número de diputados o asientos que tienen asignados cada opción o partido votado. Además, para realizar las pruebas de envío de correo al añadir un usuario al censo, he intentado implementar un servidor de correo que recibiera los mensajes para poder hacer las pruebas, pero dado que no he sido capaz de hacerlo, he optado por introducir una bandeja de salida que recoja los correos que se envían.
 [Cortabarra Romero, David](https://github.com/davcorrom) | 72 | 20 | 2259 | 8 | 11 | En mi caso, me he encargado fundamentalmente de la funcionalidad de hacer responsive toda la aplicación de Decide. Se han creado bastantes funcionalidades que han necesitado de nuevas pantallas para que los usuarios pudieran trabajar cómodamente en la aplicación. He tenido que entender todas estas funcionalidades y, de esta forma, el sistema final va a poder contar con una adaptación a cualquier tipo de pantalla con el nuevo diseño responsive de la interfaz. Por otro lado, también me he encargado de la funcionalidad de edición de perfil de usuario para usuarios registrados y autenticados en la aplicación. Por último, me he encargado de probar diferentes funcionalidades. La primera de ellas ha sido la reutilización de censo entre diferentes votaciones, probando todos los casos posibles que se podrían dar, y también la funcionalidad de inicio de sesión mediante certificado digital desde la interfaz responsive en dispositivos móviles, también probando todos los casos posibles.
 [Mera Gómez, Pablo](https://github.com/PabloMera6) | 70 | 26 | 760+ | 9 | 12 | Me he encargado principalmente del módulo de usuarios, ya que al inicio del proyecto solo el administrador podía añadir nuevos usuarios al sistema, por lo que añadí un nuevo módulo en el cuál los usuarios pudieran registrarse de manera autónoma y pudieran logearse en el sistema sin usar el login que venía por defecto en la pestaña de booth. Para mejorar este inicio de sesión también adapté el sistema para que permitiera el inicio a través de un certificado digital, ya que es una característica interesante para un sistema que busca tanto la seguridad como es el de las votaciones. También implementé el envío de correos a los usuarios que forman parte del censo de una votación cuando dicha votación comienza y cuando se hace el recuento, para que los usuarios sepan cuándo pueden ejercer el voto y cuándo pueden visualizar los resultados de esa votación. Por último he realizado tests sobre el registro y el login de usuarios, que he tenido que cambiar varias veces debido a los cambios en el módulo y a la traducción y también pruebas para las votaciones si/no
-TOTAL | tHH | tXX | tYY | tZZ | tII | Descripción breve
+TOTAL | 416 | 132 | 5927 | 57 | 65 | Descripción breve
 
 Evidencias de lo comentado en la tabla:
 
@@ -72,10 +40,6 @@ Evidencias de lo comentado en la tabla:
 [Las issues de cada integrante se pueden ver en el apartado de issues](https://github.com/Decide-chiquito/decide-part-chiquito/issues)
 
 ### Integración con otros equipos
-> Equipos con los que se ha integrado y los motivos por lo que lo ha hecho y lugar en el que se ha dado la integración:
-> * [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración
-> * [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración
-> * [Nombre-del-equipo](https://github.com/nombredeusuariodegithub): breve descripción de la integración
 
 Los equipos decide-part-chiquito-1 y decide-part-chiquito-2 se han integrado y han trabajado juntos para varías tareas como por ejemplo:
 
