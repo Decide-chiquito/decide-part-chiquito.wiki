@@ -32,11 +32,11 @@
 * [sistema desplegado](https://decide-part-chiquito.onrender.com/) 
 * [documentación generada con los distintos procesos](https://github.com/Decide-chiquito/decide-part-chiquito/tree/master/doc)
 
-># Apartados del documento 
+# Apartados del documento 
 
 >El documento del proyecto tendrá (al menos) que sintetizar los siguientes apartados:
 
->### Indicadores del proyecto
+### Indicadores del proyecto
 
 >(_debe dejar enlaces a evidencias que permitan de una forma sencilla analizar estos indicadores, con gráficas y/o con enlaces_)
 
@@ -59,7 +59,7 @@ Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
 [Pérez Vázquez, Alejandro](https://github.com/alepervaz) | HH | XX | YY | ZZ | II | Descripción breve 
 [Ramírez López, Juan Carlos](https://github.com/JuanCarlosRL) | HH | XX | YY | ZZ | II | Descripción breve 
-[Ruiz Porcel, Carmen](https://github.com/CarmenRuizPorcel) | 50| XX | YY | ZZ | II | Descripción breve 
+[Ruiz Porcel, Carmen](https://github.com/CarmenRuizPorcel) | 50| XX | YY |8| 2 | Empecé con la tarea de mejorar la interfaz de administración por lo que decidí implementar la aplicación de Unfold ya que se trata de una interfaz bonita y sencilla de implementa, después se me asignó la tarea de implementar el backup automático, pero debido a múltiples problemas en el desarrollo de la funcionalidad y después de probar las sugerencias del profesor y que no dieran resultado se decidió cerrar la issue y continuar con otra. Al final, implementé la funcionalidad de reportar una incidencia, para que los usuarios que utilicen decide puedan abrir un ticket por si surge algún problema o tiene alguna sugerencia, estos tickets pueden ser gestionados por el admin.
 [Santiago Félix, Alejandro](https://github.com/alesanfe) | HH | XX | YY | ZZ | II | Descripción breve 
 [Santiago Sánchez, Sergio](https://github.com/sersansan2) | HH | XX | YY | ZZ | II | Descripción breve 
 [Vico Martín, María](https://github.com/marvicmar) | HH | XX | YY | ZZ | II | Descripción breve 
