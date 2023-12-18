@@ -137,7 +137,39 @@ Encargado de obtener el post-procesado y mostrarlo de manera gráfica y entendib
 Este módulo está fuertemente relacionado con el módulo de autenticación pero la diferencia está en que este módulo permite al usuario final realizar todos los procesos de registro, inicio y edición de forma autónoma  sin necesidad de que lo realice el administrador. De forma técnica diremos que gestiona toda la información de los usuarios. Se integra con _autenticación_ al validar la identidad de las personas que están haciendo uso de este modulo.
 
 A continuación, se detallará todos los cambios que hemos desarrollado los miembros de decide-part-chiquito1 al proyecto:
-* 
+* **Registro de usuarios**: esta funcionalidad del módulo _usuarios_ permitirá a los usuarios que no estén registrados en el sistema, introducir sus datos para que estos queden registrados.
+
+* **Inicio sesión y cerrar sesión**: hemos creado una funcionalidad de inicio de sesión a través del nombre de usuario para que los usuarios puedan iniciar sesión en cualquier momento y no solo desde la pantalla de votar. Y como pueden iniciar sesión en cualquier momento, también podrán cerrar su sesión.
+
+* **Autenticación por google**: esta funcionalidad del módulo _autenticación y usuarios _les permitirá a los usuarios iniciar sesión o crear una cuenta a través de google. Si los usuarios no tienen cuenta, y deciden iniciar sesión con google, se les creará una cuenta y se tomarán sus datos de la cuenta de google con la que decidan iniciar sesión. En el caso de que ya estén registrados con su cuenta de google, simplemente iniciarán sesión.
+
+* **Autenticación por certificado digital**:, esta funcionalidad del módulo de_ autenticación y usuarios _les permitirá a los usuarios iniciar sesión o registrarse a través de su certificado digital. Si los usuarios no tienen cuenta a partir de su certificado digital se les creará una cuenta tomando los datos del certificado. En el caso de que ya estén registrados con su certificado digital simplemente iniciarán sesión.
+
+* **Editar usuario**: esta funcionalidad del módulo de _usuarios_ permitirá a los usuarios modificar datos como su nombre de usuario, su nombre o su correo electrónico. Esta funcionalidad es muy útil ya que si un usuario inicia sesión con su certificado digital, la aplicación no tendrá datos de su correo, pero en la aplicación hay funcionalidades muy interesantes que necesitan los correos de los usuarios o estos se perderían dichas funcionalidades. Entonces, es completamente necesario realizarlo a través de la edición de perfil para que este tipo de usuarios no podrían disfrutar de algunas funciones de Decide.
+
+* **Reutilizar censo**: esta funcionalidad permitirá a los administradores aumentar el censo de una votación fácilmente ya que solo tendrán que seleccionar dos votaciones para que el censo de una votación se copie al de la otra, no solo se pasarán los votantes, sino que también las tags y el centro de adscripción. Las reglas para que esta funcionalidad funcione es que una votación debe tener censo y la otra no deberá tenerlo. Si se usan dos votaciones con el censo vacío o con el censo lleno, no se hará ningún cambio en ninguno de los censos sino que se avisará al administrador de que las dos votaciones seleccionadas no tenían censos válidos para la reutilización.
+
+* **Importar censo a través de un csv**: esta funcionalidad permitirá a los administradores ampliar el censo de una votación de forma rápida ya que solo tendrá que tener la votación creada y un archivo csv con un formato concreto que se le indica y se añadirán todos los usuarios al censo de la votación especificada en el csv. Si se usan formatos distintos al especificado en la pantalla de importación del censo o se usan archivos que no sean csv, el censo no se importará y se le indicará.
+
+* **Exportar censo**: a partir de esta funcionalidad del voting, se podrá exportar el censo de una o varias votaciones a un archivo csv, esto permitirá a los administradores poder hacer estudios con los datos de las votaciones que exporten. Además, si solo exportan el censo de una votación podrán editar solo el número de la votación para utilizar el archivo csv en la funcionalidad de importar censo.
+
+* **Envío de correo al añadir al censo**: Se ha añadido una funcionalidad para que se les envíe un correo a los usuarios que tengan correo en sus datos. Con esto se consigue avisar al usuario de que ha sido añadidos al censo de una votación y que, en un futuro, podrá votar en dicha votación.
+
+* **Envío de correo al comenzar y finalizar votación**: Se ha añadido una funcionalidad para que se les envíe un correo a los usuarios que tengan correo en sus datos. Con esto se consigue avisar al usuario de que una votación ha comenzado y que puede votar o, por el contrario, que ha terminado y puede revisar los resultados.
+
+* **Recuento según la ley D’hondt**: se ha añadido un tipo de recuento a las votaciones, ahora se podrá elegir la forma en la que se quiere que se recuenten los resultados de la votación. El recuento D’hondt sigue la ley con su mismo nombre que es la que se utiliza en las elecciones en España y requiere que la votación tenga un número de escaños a repartir. En el caso de que el usuario no especifique el número de escaños a repartir se fijarán por defecto a 100 escaños.
+
+* **Recuento según Webster**: otro método para el recuento de los votos, este sigue la ley de webster/sainte-laguë y también requiere que el administrador al crear la votación especifique el número de escaños a repartir, si no se establecen, se usarán 100 por defecto.
+
+* **Gráficas para los escaños**: Como se han implementado dos modos de recuento de votos que conllevan el reparto de escaños, también se han añadido gráficas al módulo de visualización que representen de mejor forma el reparto de escaños. En concreto se han utilizado gráficas de rosquilla como las que se usan en España en las votaciones nacionales para representar el reparto de escaños.
+
+* **Estadísticas en vivo**: esta funcionalidad permitirá a los administradores ver estadísticas de las votaciones que ya hayan empezado para ver como avanza la votación. Adicionalmente, se podrán observar gráficas con el número de personas que han votado frente a las que no, gráficas con los resultados provisionales y gráficas con la proporción de centros de adscripción.
+
+* **Votación SI/NO**: se ha realizado toda la definición de un nuevo tipo de preguntas para nuevas votaciones que solo tengan las opciones SI/NO. Por ello, al realizar la pregunta de una votación, no se le permite al usuario elegir opciones, ya que vienen impuestas directamente las dos opciones. Además, se ha tenido que realizar toda la administración para estas votaciones, interfaz para la votación e interfaz para la visualización con una gráfica distinta.
+
+* **Aplicación Responsive**: Se ha hecho que todas las interfaces de la aplicación sean responsive para que los usuarios puedan acceder desde cualquier tipo de dispositivo. Con esto, conseguimos que la aplicación funcione correctamente en todo tipo de dispositivos.
+
+* **Tests**: Se han realizado todas las pruebas correspondientes a las funcionalidades que hemos realizado, con el objetivo de mantener la cobertura de pruebas de la aplicación en un 80-90% y que se prueben correctamente todos los incrementos realizados.
 
 ### Visión global del proceso de desarrollo 
 Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
