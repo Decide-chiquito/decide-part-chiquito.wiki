@@ -144,13 +144,15 @@ A continuación, se detallará todos los cambios que hemos desarrollado los miem
 
 * **Internacionalización de Decide**:
 
-* **Envío de mails**:
+* **Envío de mails**: Se ha desarrollado un sistema para permitir el envío de emails dentro del sistema de una forma eficiente y rápida.
 
 * **Resultados de las votaciones con gráficas**:
 
 * **Interfaz para ver las notificaciones de las votaciones**:
 
-* **Interfaz de navegación**:
+* **Interfaz de navegación**: Dado que originalmente la navegación del sistema se basaba en el rutas y no era cómoda para el usuario final, se ha desarrollado un sistema de navegación dentro del sistema, con sus correspondientes rutas, de tal forma que el usuario no necesite escribir directamente la ruta, sino que mediante una serie de botones llegue a su destino.
+
+* **Auditoria de la base de datos**: Para otorgar el poder de comprobar las transacciones realizadas a nivel de base de datos se ha llevado a cabo un proceso por el cual se realiza una auditoria de las tablas implicadas en el sistema, registrando por ende todos los cambios que se realicen en las mismas.
 
 * **Etiqueta para los censos**:
 
@@ -173,6 +175,8 @@ A continuación, se detallará todos los cambios que hemos desarrollado los miem
 * **Reportar inicidencias**: Se ha creado un nuevo módulo para que esta funcionalidad sea posible, en este modulo se ha implementado un formulario para crear una incidencia indicando el título y la descripción de la incidencia/sugerencia. Este formulario es accesible mediante un botón de  "Report incidence" que se encuentra en la barra de navegación por lo que se puede acceder a el desde todas las pantallas. Por otro lado, el admin puede ver todos lo tickets publicados en la interfaz de admin y puede gestionarlos cambiándole el estado, o a resuelto o no resuelto (el estado por defecto es pendiente), además el admin puede filtrar los tickets según su estado.
 
 * **Tests**: Se han realizado todas las pruebas correspondientes a las funcionalidades que hemos realizado, con el objetivo de mantener la cobertura de pruebas de la aplicación en un 80-90% y que se prueben correctamente todos los incrementos realizados.
+
+* **Despliegue en Render**: Se ha llevado a cabo el despliegue en el País Render, además mediante un workflow se ha conseguido automatizar la actualización del sistema.
 
 ### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
 La finalidad de este apartado es mostrar le proceso que se ha seguido que se ha seguido para implementar cambios en el proyecto. Enlazando el proceso con las herramientas y se podrán un ejemplo de un cambio para mostrar como abordaríamos el desarrollo de dicho cambio hasta llevarlo a producción. En primer lugar, antes de empezar a pensar en proponer y en hacer cambios, decidimos reunirnos para tomar dos decisiones importantes como serían la política de gestión de equipos y la política de gestión del código donde se definió como se usaría el repositorio de código (el mismo para ambos equipos), la estrategia de ramificación (gitflow) , la política de commits (conventional commits) y como se integrarían los cambios (las pull request a develop necesitan una aprobación y a master necesitan dos).
