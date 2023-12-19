@@ -178,7 +178,7 @@ A continuación, se detallará todos los cambios que hemos desarrollado los miem
 
 * **Despliegue en Render**: Se ha llevado a cabo el despliegue en el País Render, además mediante un workflow se ha conseguido automatizar la actualización del sistema.
 
-### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
+### Visión global del proceso de desarrollo
 La finalidad de este apartado es mostrar le proceso que se ha seguido que se ha seguido para implementar cambios en el proyecto. Enlazando el proceso con las herramientas y se podrán un ejemplo de un cambio para mostrar como abordaríamos el desarrollo de dicho cambio hasta llevarlo a producción. En primer lugar, antes de empezar a pensar en proponer y en hacer cambios, decidimos reunirnos para tomar dos decisiones importantes como serían la política de gestión de equipos y la política de gestión del código donde se definió como se usaría el repositorio de código (el mismo para ambos equipos), la estrategia de ramificación (gitflow) , la política de commits (conventional commits) y como se integrarían los cambios (las pull request a develop necesitan una aprobación y a master necesitan dos).
 
 Posteriormente, tras el primer milestone, los equipos que colaboraríamos decidimos hacer una reunión para repartirnos los subsistemas de la aplicación entre los dos grupos, para que cada grupo propusiese cambios en los subsistemas que le correspondiesen. En esta reunión también se definieron. Una vez repartidos los subsistemas cada equipo propuso un conjunto de posibles cambios como podrían ser el inicio de sesión con certificado digital, la reutilización de censo, la traducción, hacer las interfaces responsive etc. Siempre teniendo en cuenta las dependencias que podrían tener unas tareas con otras.
@@ -221,7 +221,7 @@ Y tras crear la tag, se sube al repositorio remoto y en el se hace una pull requ
 
 Posteriormente se mostrará un ejemplo para que el proceso se pueda entender más adecuadamente.
 
-### Entorno de desarrollo (800 palabras aproximadamente)
+### Entorno de desarrollo
 
 El entorno de desarrollo que ha decidido usar el equipo decide-part-chiquito2 ha sido **Visual Studio Code** dado que todos estamos familiarizados con el mismo tras usarlo durante toda la carrera. Sin embargo, si hablamos de la manera en la que hemos utilizado Ubuntu, difiere un poco. Casi todos los miembros del grupo han instalado una máquina virtual de Ubuntus en VitualBox, a diferencia de Maria Vico y Sergio Santiago que tienes equipos con sistema Linux. Con respecto a la versión de **Python** usada, se ha instalado la recomendada a principio de curso **(Python 3.10)** dentro del entorno virtual que más adelante se explicará cómo instalar.
 
@@ -319,6 +319,9 @@ De esta manera lanza el proyecto en local y comprueba que el nuevo recuento impl
 Tras estas comprobaciones, el supervisor confirma a través del grupo de Whatsapp que todo funciona correctamente, por lo tanto, un revisor acepta la pull request y adjunta alguna prueba del correcto funcionamiento si lo cree necesario y acepta el merge a la rama develop.
 
 Si seguimos con el flujo normal de una propuesta de cambio, se debe asignar los tests de la nueva funcionalidad a un miembro, preferiblemente que no haya formado parte del proceso, y dicho miembro se encargará de probar, diseñando nuevos tests, que la funcionalidad realizada actúa como esperábamos. Estos test se deben realizar preferiblemente en la misma rama en la cuál se hizo la funcionalidad.
+
+### Incidencias
+
 
 ### Conclusiones y trabajo futuro
 
