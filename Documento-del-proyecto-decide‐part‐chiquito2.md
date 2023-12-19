@@ -57,7 +57,7 @@
 
 Miembro del equipo  | Horas | Commits | LoC | Test | Issues | Incremento |
 ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |  ------------- | 
-[Pérez Vázquez, Alejandro](https://github.com/alepervaz) | HH | XX | YY | ZZ | II | En primer lugar comencé realizando la configuración del repositorio para conseguir tener un entorno de de integración continua sobre el que trabajar, además realice la conexión de codacy con el nuestro repositorio para poder analizar el código que íbamos subiendo. En segundo lugar pase a hacer los listados del usuario tanto para las cabinas de votación donde te mostraba un listado de las votaciones activas en las que te encuentras en el censo, como de los resultados de las votaciones en las que has participado, todo ello comprobado con sus correspondientes test. Luego proseguí realizando la funcionalidad que proveía al usuario de un botón para iniciar y cerrar sesión, de nuevo realizando los test. Además añadí la traducción de la pagina a ingles o español en base al idioma que tuviera el navegador en uso. Uno de los problemas que conllevo a una subida de las horas de trabajo fue que la traducción provocaba el error de muchos test, los cuales tuve que arreglar. Finalmente mi ultima tarea consistió en realizar los test para la funcionalidad de preguntas múltiples de un compañero.     
+[Pérez Vázquez, Alejandro](https://github.com/alepervaz) | 75 | XX | YY | ZZ | II | En primer lugar comencé realizando la configuración del repositorio para conseguir tener un entorno de de integración continua sobre el que trabajar, además realice la conexión de codacy con el nuestro repositorio para poder analizar el código que íbamos subiendo. En segundo lugar pase a hacer los listados del usuario tanto para las cabinas de votación donde te mostraba un listado de las votaciones activas en las que te encuentras en el censo, como de los resultados de las votaciones en las que has participado, todo ello comprobado con sus correspondientes test. Luego proseguí realizando la funcionalidad que proveía al usuario de un botón para iniciar y cerrar sesión, de nuevo realizando los test. Además añadí la traducción de la pagina a ingles o español en base al idioma que tuviera el navegador en uso. Uno de los problemas que conllevo a una subida de las horas de trabajo fue que la traducción provocaba el error de muchos test, los cuales tuve que arreglar. Finalmente mi ultima tarea consistió en realizar los test para la funcionalidad de preguntas múltiples de un compañero.     
 [Ramírez López, Juan Carlos](https://github.com/JuanCarlosRL) | 76 | 33 | 1005 | 14 | 10 | Descripción breve 
 [Ruiz Porcel, Carmen](https://github.com/CarmenRuizPorcel) | 65| 26 | 434 |8| 4 | Empecé con la tarea de mejorar la interfaz de administración por lo que decidí implementar la aplicación de Unfold ya que se trata de una interfaz bonita y sencilla de implementa, después se me asignó la tarea de implementar el backup automático, pero debido a múltiples problemas en el desarrollo de la funcionalidad y después de probar las sugerencias del profesor y que no dieran resultado se decidió cerrar la issue y continuar con otra. Al final, implementé la funcionalidad de reportar una incidencia, para que los usuarios que utilicen decide puedan abrir un ticket por si surge algún problema o tiene alguna sugerencia, estos tickets pueden ser gestionados por el admin.
 [Santiago Félix, Alejandro](https://github.com/alesanfe) | 77 | 37 | 715 | 9| 5| Comencé implementando una API Rest para administradores. Al darme cuenta de que parte de esta ya estaba implementada en el propio proyecto, decidí ampliarla para que estuviera disponible el CRUD completo. Posteriormente, me encargué de la funcionalidad para la recuperación de contraseña, la cual no presentó ningún problema y se programó y probó en el mismo día. Después, fui uno de los miembros encargados de los flujos de trabajo para la correcta automatización del proyecto. Luego, modifiqué el script de construcción, realizando cambios en el Dockerfile para que la imagen permitiera el uso de los comandos con los que estamos familiarizados, buscando una mayor optimización de espacio y despliegue. También se realizaron modificaciones en otros archivos, como el NGINX. Posteriormente, me encargué de implementar las variables de entorno y corregir errores en la configuración, como la ubicación incorrecta de los módulos y las aplicaciones instaladas. En el proceso, se encontró un error en los archivos estáticos y se corrigió.
@@ -142,7 +142,7 @@ Este subsistema es el encargado de la creación de ticket, que permite a los usu
 
 A continuación, se detallará todos los cambios que hemos desarrollado los miembros de decide-part-chiquito2 al proyecto:
 
-* **Internacionalización de Decide**:
+* **Internacionalización de Decide**:Esta cambio tenia como finalidad conseguir una interfaz traducible tanto en ingles como en español, dicha traducción esta configurada de forma automática para detectar el idioma del navegador en el que se accede a la plataforma de decide y mostrarte tu idioma de preferencia. 
 
 * **Envío de mails**: Se ha desarrollado un sistema para permitir el envío de emails dentro del sistema de una forma eficiente y rápida.
 
@@ -160,11 +160,11 @@ A continuación, se detallará todos los cambios que hemos desarrollado los miem
 
 * **Múltiples preguntas por votación**:
 
-* **Listado de votaciones activas de un usuario**:
+* **Listado de votaciones activas de un usuario**: El objetivo de este cambio era proporcionar al usuario un listado de las votaciones que se encuentran activas y en las que dicho usuario se encuentra en el censo y por tanto puede participar de forma activa
 
-* **Listado de resultados de votaciones**:
+* **Listado de resultados de votaciones**: Con este cambio proporcionamos al usuario un listado de los resultados de las votaciones en las que ha participado 
 
-* **Logout de la aplicación**:
+* **Logout de la aplicación**: Se ha implementado un la funcionalidad que permite al usuario cerrar sesión en la plataforma
 
 * **API Rest**:
 
