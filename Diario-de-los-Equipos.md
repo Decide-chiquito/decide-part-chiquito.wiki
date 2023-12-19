@@ -147,7 +147,7 @@ Acuerdo 2023-07-02: Se ha acordado el día de grabación del video
 
 
 > [Ramírez López, Juan Carlos](https://github.com/JuanCarlosRL) 
-> > ![image](https://github.com/Decide-chiquito/decide-part-chiquito/assets/72872031/654a466a-f66d-4da8-8f11-5cf4b1f41971)
+> > ![image](https://github.com/Decide-chiquito/decide-part-chiquito/assets/72872031/1ea4d131-9d2f-4af9-b2a8-04346fa6e5f4)
 
 
 > [Ruiz Porcel, Carmen](https://github.com/CarmenRuizPorcel)
