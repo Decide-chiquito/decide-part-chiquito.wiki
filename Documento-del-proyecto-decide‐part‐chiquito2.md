@@ -321,7 +321,7 @@ Tras estas comprobaciones, el supervisor confirma a través del grupo de Whatsap
 Si seguimos con el flujo normal de una propuesta de cambio, se debe asignar los tests de la nueva funcionalidad a un miembro, preferiblemente que no haya formado parte del proceso, y dicho miembro se encargará de probar, diseñando nuevos tests, que la funcionalidad realizada actúa como esperábamos. Estos test se deben realizar preferiblemente en la misma rama en la cuál se hizo la funcionalidad.
 
 ### Incidencias
-
+Describir aquí la incidedencia con los tests
 
 ### Conclusiones y trabajo futuro
 
