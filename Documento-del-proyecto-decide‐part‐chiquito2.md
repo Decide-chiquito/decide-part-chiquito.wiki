@@ -130,11 +130,11 @@ A continuación, se detallará todos los cambios que hemos desarrollado los miem
 
 * **Auditoria de la base de datos**: Para otorgar el poder de comprobar las transacciones realizadas a nivel de base de datos se ha llevado a cabo un proceso por el cual se realiza una auditoria de las tablas implicadas en el sistema, registrando por ende todos los cambios que se realicen en las mismas.
 
-* **Etiqueta para los censos**:
+* **Etiqueta para los censos**: Se introdujo la entidad de etiquetas como una funcionalidad esencial para clasificar y mejorar el filtrado en los censos. Esta característica permite asignar etiquetas a los participantes o elementos del censo, lo que facilita la organización y categorización de la información. La implementación de etiquetas proporciona una herramienta valiosa para los administradores al permitirles realizar búsquedas más específicas y filtrar datos de manera más efectiva dentro de los censos.
 
-* **Voto único**:
+* **Voto único**: Se implementó la opción de voto único para ofrecer flexibilidad en la configuración de las votaciones. Esta característica permite a los creadores de votaciones decidir si desean restringir los votos a una única participación por usuario o permitir múltiples intentos, guardándose sólo el último intento efectuado. La capacidad de configurar una votación como de "voto único" o permitir múltiples votos brinda a los administradores un control preciso sobre el proceso electoral, adaptándolo a diferentes contextos y requisitos.
 
-* **Múltiples preguntas por votación**:
+* **Múltiples preguntas por votación**: Se realizó una reestructuración significativa en la aplicación para admitir la creación de votaciones con múltiples preguntas. Esta mejora permite configurar encuestas con un número variable de preguntas, lo que amplía considerablemente las posibilidades de recopilación de información, permitiendo crear desde encuestas simples hasta cuestionarios más complejos con varias preguntas. Esta funcionalidad contribuye a hacer la aplicación más versátil y adaptable a diversas necesidades de recopilación de datos mediante votaciones.
 
 * **Listado de votaciones activas de un usuario**: El objetivo de este cambio era proporcionar al usuario un listado de las votaciones que se encuentran activas y en las que dicho usuario se encuentra en el censo y por tanto puede participar de forma activa
 
@@ -153,6 +153,8 @@ A continuación, se detallará todos los cambios que hemos desarrollado los miem
 * **Tests**: Se han realizado todas las pruebas correspondientes a las funcionalidades que hemos realizado, con el objetivo de mantener la cobertura de pruebas de la aplicación en un 80-90% y que se prueben correctamente todos los incrementos realizados.
 
 * **Despliegue en Render**: Se ha llevado a cabo el despliegue en el País Render, además mediante un workflow se ha conseguido automatizar la actualización del sistema.
+
+Adicionalmente cabe mencionar la creación de un script de inicialización del proyecto "init.sh" el cual se encarga de configurar todo desde cero, incluyendo la creación el entorno virtual, configuración del mensaje de commit, instalación de dependencias, configuración de la base de datos, ejecución de las pruebas y análisis de cobertura entre otras configuraciones fundamentales para inicializar el proyecto.
 
 ### Visión global del proceso de desarrollo
 La finalidad de este apartado es mostrar le proceso que se ha seguido que se ha seguido para implementar cambios en el proyecto. Enlazando el proceso con las herramientas y se podrán un ejemplo de un cambio para mostrar como abordaríamos el desarrollo de dicho cambio hasta llevarlo a producción. En primer lugar, antes de empezar a pensar en proponer y en hacer cambios, decidimos reunirnos para tomar dos decisiones importantes como serían la política de gestión de equipos y la política de gestión del código donde se definió como se usaría el repositorio de código (el mismo para ambos equipos), la estrategia de ramificación (gitflow) , la política de commits (conventional commits) y como se integrarían los cambios (las pull request a develop necesitan una aprobación y a master necesitan dos).
