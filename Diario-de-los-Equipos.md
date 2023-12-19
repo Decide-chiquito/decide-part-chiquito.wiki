@@ -168,9 +168,9 @@ Acuerdo 2023-07-02: Se ha acordado el día de grabación del video
 
 
 ## Resumen de total de reuniones empleadas en el equipo
-Total de reuniones: 4
+Total de reuniones: 5
 
-Total de reuniones presenciales: 2
+Total de reuniones presenciales: 3
 
 Total de reuniones virtuales: 2
 
@@ -179,10 +179,45 @@ Total de tiempo empleado en reuniones presenciales: 3 horas
 Total de tiempo empleado en reuniones virtuales: 2 horas
 
 ## Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
-### ACTA 2023-0N
+### ACTA 2023-08
 
-Asistentes: miembros del decide-part-chiquito-2
+Asistentes: Miembros del decide-part-chiquito-2
 
 Acuerdos tomados:
 
-Acuerdo 2023-0N-0M: 
+Acuerdo 2023-08-01: Tras la reunión general con el otro equipo, procedimos a repartir entre los miembros las tareas asignadas a nuestro grupo.
+
+### ACTA 2023-09
+
+Asistentes: Miembros del decide-part-chiquito-2
+
+Acuerdos tomados:
+
+Acuerdo 2023-09-01: Tras el primer milestone nos reunimos, para agregar más subtareas de los módulos pertenecientes al grupo, puesto que nos habíamos quedado ya sin ellas.
+
+### ACTA 2023-10
+
+Asistentes: Miembros del decide-part-chiquito-2
+
+Acuerdos tomados:
+
+Acuerdo 2023-10-01: Debido a unas incidencias de solapamiento de tareas, debido a que algunas de las actividades a implementar de ambos equipos tenían similutides, así que procedimos a darle un efecto diferente. 
+
+### ACTA 2023-11
+
+Asistentes: Miembros del decide-part-chiquito-2
+
+Acuerdos tomados:
+
+Acuerdo 2023-10-01: Tras el milestone 2, nos reunimos para realizar una retrospectiva de este, y acordamos realizar una reunión antes del siguiente milestone para preparar la presentación mejor.
+
+### ACTA 2023-12
+
+Asistentes: Miembros del decide-part-chiquito-2
+
+Acuerdos tomados:
+
+Acuerdo 2023-12-01: Nos reunimos para realizar la grabación, y cerrar los últimos hitos del proyecto, realizando una revisión final del mismo.
+
+
+
