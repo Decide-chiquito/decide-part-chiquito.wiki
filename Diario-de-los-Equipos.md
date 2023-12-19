@@ -218,7 +218,9 @@ Asistentes: Miembros del decide-part-chiquito-2
 Acuerdos tomados:
 
 Acuerdo 2023-12-01: Nos reunimos para acordar como realizaremos la grabación del video. y cerrar los últimos hitos del proyecto, realizando una revisión final del mismo.
+
 Acuerdo 2023-12-02: Acordamos una fecha para reunirnos y realizar el video.
+
 Acuerdo 2023-12-03: Decidimos como y qué personas se encargarían de cada parte de la revisión final del proyecto.
 
 
