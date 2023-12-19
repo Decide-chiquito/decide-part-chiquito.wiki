@@ -146,9 +146,9 @@ A continuación, se detallará todos los cambios que hemos desarrollado los miem
 
 * **Envío de mails**: Se ha desarrollado un sistema para permitir el envío de emails dentro del sistema de una forma eficiente y rápida.
 
-* **Resultados de las votaciones con gráficas**:
+* **Resultados de las votaciones con gráficas**: Se ha implementado una representación gráfica para mostrar los datos en visualizer, concretamente se ha optado por un gráfico de barras ya que es uno de los más usado para este tipo de resultados.
 
-* **Interfaz para ver las notificaciones de las votaciones**:
+* **Interfaz para ver las notificaciones de las votaciones**: La interfaz notifica al usuario sobre sus votaciones en las que se encuentra censado, mostrando detalles como título, estado (Abierta, Cerrada, Creada) y su participación previa. Permite clics para redirigir a visualizer o booth según el estado, incorpora un filtro de búsqueda por fechas y nombres, y ha sido sometida a pruebas exhaustivas.
 
 * **Interfaz de navegación**: Dado que originalmente la navegación del sistema se basaba en el rutas y no era cómoda para el usuario final, se ha desarrollado un sistema de navegación dentro del sistema, con sus correspondientes rutas, de tal forma que el usuario no necesite escribir directamente la ruta, sino que mediante una serie de botones llegue a su destino.
 
