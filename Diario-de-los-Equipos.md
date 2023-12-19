@@ -168,20 +168,20 @@ Acuerdo 2023-07-02: Se ha acordado el día de grabación del video
 
 
 ## Resumen de total de reuniones empleadas en el equipo
-Total de reuniones: 
+Total de reuniones: 4
 
-Total de reuniones presenciales: Z
+Total de reuniones presenciales: 2
 
-Total de reuniones virtuales: W
+Total de reuniones virtuales: 2
 
-Total de tiempo empleado en reuniones presenciales: X horas
+Total de tiempo empleado en reuniones presenciales: 3 horas
 
-Total de tiempo empleado en reuniones virtuales: Y horas
+Total de tiempo empleado en reuniones virtuales: 2 horas
 
 ## Actas de acuerdos de las reuniones en las que se tomaron decisiones importantes
 ### ACTA 2023-0N
 
-Asistentes: 
+Asistentes: miembros del decide-part-chiquito-2
 
 Acuerdos tomados:
 
