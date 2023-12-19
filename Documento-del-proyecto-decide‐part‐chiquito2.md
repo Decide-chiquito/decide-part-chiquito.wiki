@@ -299,7 +299,10 @@ Tras estas comprobaciones, el supervisor confirma a través del grupo de Whatsap
 Si seguimos con el flujo normal de una propuesta de cambio, se debe asignar los tests de la nueva funcionalidad a un miembro, preferiblemente que no haya formado parte del proceso, y dicho miembro se encargará de probar, diseñando nuevos tests, que la funcionalidad realizada actúa como esperábamos. Estos test se deben realizar preferiblemente en la misma rama en la cuál se hizo la funcionalidad.
 
 ### Incidencias
-Describir aquí la incidedencia con los tests
+En cuanto a las incidencias debido a falta de tiempo y a la gran complejidad que conllevaba no se han solucionar. 
+En Primer lugar, se originó una incidencias en cuanto a la funcionalidad de creación de preguntas múltiples se refiere. La creación de esta funcionalidad provocó multitud de conflictos de código debido a que los archivos de código que se manipularon, habían sido manipulados previamente por otros colaboradores para desarrollar otras funcionalidades. Asimismo, el otro problema existente era que la adaptación de la funcionalidad de preguntas múltiples a la funcionalidad existente en develop ocasionó a su vez que la lógica con la que los test se habían desarrollado tuvieran que ser cambiadas. 
+En segundo lugar, otra incidencia para la cual encontramos multitud de conflictos fue la fix de la internacionalización. Esta segunda versión de la internacionalización se encontró con multitud de conflictos de test una vez había sido desarrollada, los cuales al igual que con la funcionalidad de múltiples preguntas se decidió que no se resolverían debido a la gran cantidad de conflictos existentes.
+En definitiva previamente a los errores la aplicación se encontraba con un porcentaje de coverage de test del 91%, sin embargo ambas incidencias que hemos comentado provocaban un cambio en la lógica de multitud de test. Sin embargo tras consultarlo con los profesores, se nos sugirió que subiéramos la funcionalidad a pesar de que los test no fuesen arreglados por falta de tiempo.
 
 ### Conclusiones y trabajo futuro
 
