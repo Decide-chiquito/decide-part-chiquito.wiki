@@ -155,7 +155,7 @@ Acuerdo 2023-07-02: Se ha acordado el día de grabación del video
 
 
 > [Santiago Félix, Alejandro](https://github.com/alesanfe)
-> > ![image](https://github.com/Decide-chiquito/decide-part-chiquito/assets/72869496/be2733d7-7e8d-461a-8ae8-5dd1af66253b)
+> > ![image](https://github.com/Decide-chiquito/decide-part-chiquito/assets/72869496/0c4b1908-550e-4b28-ab1b-386cbb6a19db)
 
 
 > [Santiago Sánchez, Sergio](https://github.com/sersansan2)
