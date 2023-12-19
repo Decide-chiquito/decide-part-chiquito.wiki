@@ -74,7 +74,7 @@ Los equipos decide-part-chiquito-1 y decide-part-chiquito-2 se han integrado y h
 
 - Automatización de la integración, ambos grupos han trabajado para crear workflows con distintas comprobaciones para que se ejecuten en las pull request
 
-- Interfaces responsive, el grupo decide-part-chiquito-1 se ha encargado de hacer que todas las interfaces se vena bien en dispositivos móviles incluyendo también las interfaces del grupo decide-part-chiquito-2
+- Interfaces responsive, el grupo decide-part-chiquito-1 se ha encargado de hacer que todas las interfaces se vean bien en dispositivos móviles incluyendo también las interfaces del grupo decide-part-chiquito-2
 
 - Ambos grupos tambien han colaborado en la revisión del codigo, ya que cuando se ha subido alguna pull request en algunos casos los integrantes de un equipo han revisado el código que han subido los integrantes del otro equipo.
 
