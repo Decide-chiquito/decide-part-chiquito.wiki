@@ -142,9 +142,9 @@ A continuación, se detallará todos los cambios que hemos desarrollado los miem
 
 * **Logout de la aplicación**: Se ha implementado un la funcionalidad que permite al usuario cerrar sesión en la plataforma
 
-* **API Rest**:
+* **API Rest**: Se ha implementado una funcionalidad que permite a los administradores poder utilizar una API completa de los usuarios ya que antes el usuario no podía hacer un CRUD completa sobre las entidades de votación.
 
-* **Recuperación de comtraseña**:
+* **Recuperación de contraseña**: El usuario tendrá la capacidad de recuperar la contraseña mediante su correo teniendo que dar una contraseña que sea válida para asegurarnos que la nueva contraseña sea lo suficientemente fuerte y no pueda ser comprometida.
 
 * **Interfaz de administrador**: Se ha mejorado la estética del panel de administración para que sea más agradable cuando los clientes accedan a ella, esta mejora estética se ha llevado a cabo mediante la app de Unfold
 
