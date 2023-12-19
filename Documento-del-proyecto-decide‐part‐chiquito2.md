@@ -88,23 +88,236 @@ Atendiendo a todo esto, decide-part-chiquito2 ha realizado múltiples incremento
 
 Para poder realizar todos estos cambios, se han definido y seguido diferentes políticas y procesos los cuales han ayudado a que el trabajo se encuentre organizado y que cualquier mínima modificación esté monitorizada de principio a fin. Estamos hablando de múltiples políticas para procesos como la gestión de equipos, la gestión del código, la realización de commits, la integración de cambios o la gestión de incidencias, entre otros. Desde decide-part-chiquito2 se han seguido una serie de procesos bien definidos con los que se han facilitado las labores de gestión, implementación y seguimiento, y con los que se ha evitado el caos en el código, primando el orden y la claridad.
 
-Por último, es importante mencionar el entorno de desarrollo empleado, mencionando que todos los desarrolladores han trabajado desde Visual Studio Code dentro de instalaciones de Ubuntu 22.03 LTS. El código se encuentra en lenguaje Python fundamentalmente, y se ha hecho uso del framework Django, todos estos elementos de desarrollo, heredado como es evidente, del proyecto inicial de Decide.
+Por último, es importante mencionar el entorno de desarrollo empleado, mencionando que todos los desarrolladores han trabajado desde Visual Studio Code dentro de las maquinas virtuales proporcionadas por la asignatura y algunos compañeros con Linux instalados en sus equipos. El código se encuentra en lenguaje Python fundamentalmente, y se ha hecho uso del framework Django, todos estos elementos de desarrollo, heredado como es evidente, del proyecto inicial de Decide.
 
 Con este proyecto, se han reforzado firmemente los conocimientos de los desarrolladores, ya no solo el conocimiento puramente técnico y relacionado con la implementación, sino fundamentalmente en el ámbito de la gestión en proyectos de desarrollo software.
 
 A continuación, con los siguientes apartados, vamos a tratar en mayor profundidad todos los puntos vistos brevemente en este resumen. Así, vamos a ver los siguientes apartados: descripción del sistema, visión global del proceso de desarrollo, entorno de desarrollo, ejercicio de propuesta de cambio, y conclusiones y trabajo futuro.
 
 ### Descripción del sistema (1.500 palabras aproximadamente)
-Se explicará el sistema desarrollado desde un punto de vista funcional y arquitectónico. Se hará una descripción tanto funcional como técnica de sus componentes y su relación con el resto de subsistemas. Habrá una sección que enumere explícitamente cuáles son los cambios que se han desarrollado para el proyecto. 
+En este apartado, trataremos de comentar de forma detallada una descripción del sistema en el que hemos trabajado. Para ello, trataremos de realizar una descripción de todos los componentes del sistema tanto técnica como funcional y las relaciones que tienen los mismos. Para finalizar, trataremos de enumerar detalladamente todos los cambios que hemos realizado.
+
+Nuestro sistema trata de una plataforma de voto electrónico llamada Decide, un sistema desarrollado para la asignatura Evaluación y Gestión de la Configuración  al que vamos a aplicarle ciertos incrementos funcionales para tratar de adaptarlo a nuestras necesidades.
+
+En este caso, la arquitectura de Decide trata de ciertos subsistemas que funcionan de forma independiente conectados entre sí mediante API. Esto permite que cada parte se encargue de una tarea concreta en el sistema de voto. Por tanto, tendremos que coordinar todo el desarrollo para que se puedan comunicar y el sistema funcione en conjunto correctamente. A continuación, detallamos los subsistemas:
+
+* **Autenticación (Authentication)**:
+Este componente garantiza toda la seguridad e integridad del proceso de autenticación de los votantes, evitando fraudes y suplantaciones. Con esto, conseguimos que nuestro sistema sepa exactamente la persona que va a votar y que no pueda votar más de una vez. Utiliza técnicas seguras de autenticación como puede ser el uso de tokens.	
+Se integra con _usuarios_ para validar la identidad durante el registro, inicio o edición. También, _Censo y cabina de votación_ para comprobar si el usuario está en el censo y puede votar.
+
+* **Cabina de votación (Booth)**:
+Se basa en la interfaz para poder votar, mostrando una votación en concreto y permitiendo al votante ejercer su derecho. Desarrolla una interfaz de usuario intuitiva y segura. Se integra con el módulo de _votaciones_ para obtener la votación sobre la que se va a votar y _recuento_ para mandar el voto que se ha realizado. También, _Censo y autenticación_ para comprobar si el usuario está en el censo y puede votar.
+
+* **Base (Base)**:
+Este subsistema se utiliza en forma de librería, ofreciendo distintas funcionalidades comunes para los demás.
+Proporciona funciones comunes para todos los subsistemas. Se integra con la mayoría de los subsistemas.
+
+* **Censo (Census)**:
+Trata de autorizar a una persona concreta votar en una votación concreta, es decir, gestiona la lista de votantes autorizados para cada votación. Se integra con _autenticación y cabina de votación_ para comprobar si el usuario está en el censo y puede votar.
+
+* **Recuento (Mixnet)**:
+Se encarga de toda la parte criptográfica de una votación a la hora de cifrar los votos para, más tarde, descifrarlos y poder realizar el recuento. Diremos que se trata de una red de ordenadores que van a generar una clave compartida para cifrar los votos y de esta manera, solo se podrá descifrar cuando todas las autoridades se pongan de acuerdo. A la hora de contar los votos, se aplica un barajado, cumpliendo el anonimato de cada votante sin saber qué ha votado cada usuario. Implementa algoritmos criptográficos para asegurar la 
+ confidencialidad y anonimato de los votos con una red de distintos ordenadores que participan en el proceso. Se integra con _cabina de votación_ de la que recibe un voto y lo manda al subsistema de _almacenamiento de votos_. Tras hacer el correspondiente recuento, envía los votos para el _post-procesado_.
+
+* **Post-procesado (Postproc)**:
+Este subsistema es el encargado de procesar los resultados del recuento. Es decir, se encarga de traducir y aplicar las reglas que hayamos definido al recuento. Implementa los algoritmos específicos para cada método de recuento con lógica avanzada como pueden ser la ley d´Hont. Se integra con _votación y visualizador_ al obtener la votación y el tipo de procesamiento que necesita y enviarlo al _Visualizador_. También, con _Autenticación_ al necesitar el token del autenticado para realizar todos los cálculos.
+
+* **Almacenamiento de votos (Store)**:
+Se encarga de todo el almacenamiento de votos cifrados. Incluye toda la información en la base de datos de los elementos cifrados para garantizar la confidencialidad. Se integra con el _recuento _ para almacenar los votos cifrados y obtenerlos para, posteriormente, descifrar.
+
+* **Votaciones (Voting)**:
+Es la base de todo el proyecto, define una posible votación con una pregunta asociada con distintas opciones y configuraciones. Almacena toda la información detallada sobre las votaciones. Se integra con varios como pueden ser el _Censo, Cabina de votación, Post-procesado, Visualizador_, ya que todos necesitan saber la votación que están tratando.
+
+* **Visualizador (Visualizer)**:
+Encargado de obtener el post-procesado y mostrarlo de manera gráfica y entendible para el usuario final. Trata de desarrollar una interfaz gráfica representando todos los resultados.	Se integra con _Votación y post-procesado_ ya que recibe los datos de la votación y el recuento para mostrarlos al usuario.
+
+* **Usuarios (Users)**:
+Este módulo está fuertemente relacionado con el módulo de autenticación pero la diferencia está en que este módulo permite al usuario final realizar todos los procesos de registro, inicio y edición de forma autónoma  sin necesidad de que lo realice el administrador. De forma técnica diremos que gestiona toda la información de los usuarios. Se integra con _autenticación_ al validar la identidad de las personas que están haciendo uso de este modulo.
+
+* **Mailer**:
+Este modulo se encarga de los envíos de emails a los usuarios para mejorar la comunicación con los usuario.
+
+* **Ticket**:
+Este subsistema es el encargado de la creación de ticket, que permite a los usuarios reportar las incidencias encontradas y enviar sugerencias sobre la  plataforma, además permite a el admin administrar estos tickets para estar seguro de cuales de ellos estén por resolver, cuales resueltos y cuales no se van a resolver.
+
+A continuación, se detallará todos los cambios que hemos desarrollado los miembros de decide-part-chiquito2 al proyecto:
+
+* **Internacionalización de Decide**:
+
+* **Envío de mails**:
+
+* **Resultados de las votaciones con gráficas**:
+
+* **Interfaz para ver las notificaciones de las votaciones**:
+
+* **Interfaz de navegación**:
+
+* **Etiqueta para los censos**:
+
+* **Voto único**:
+
+* **Múltiples preguntas por votación**:
+
+* **Listado de votaciones activas de un usuario**:
+
+* **Listado de resultados de votaciones**:
+
+* **Logout de la aplicación**:
+
+* **API Rest**:
+
+* **Recuperación de comtraseña**:
+
+* **Interfaz de administrador**: Se ha mejorado la estética del panel de administración para que sea más agradable cuando los clientes accedan a ella, esta mejora estética se ha llevado a cabo mediante la app de Unfold
+
+* **Reportar inicidencias**: Se ha creado un nuevo módulo para que esta funcionalidad sea posible, en este modulo se ha implementado un formulario para crear una incidencia indicando el título y la descripción de la incidencia/sugerencia. Este formulario es accesible mediante un botón de  "Report incidence" que se encuentra en la barra de navegación por lo que se puede acceder a el desde todas las pantallas. Por otro lado, el admin puede ver todos lo tickets publicados en la interfaz de admin y puede gestionarlos cambiándole el estado, o a resuelto o no resuelto (el estado por defecto es pendiente), además el admin puede filtrar los tickets según su estado.
+
+* **Tests**: Se han realizado todas las pruebas correspondientes a las funcionalidades que hemos realizado, con el objetivo de mantener la cobertura de pruebas de la aplicación en un 80-90% y que se prueben correctamente todos los incrementos realizados.
 
 ### Visión global del proceso de desarrollo (1.500 palabras aproximadamente)
-Debe dar una visión general del proceso que ha seguido enlazándolo con las herramientas que ha utilizado. Ponga un ejemplo de un cambio que se proponga al sistema y cómo abordaría todo el ciclo hasta tener ese cambio en producción. Los detalles de cómo hacer el cambio vendrán en el apartado correspondiente. 
+La finalidad de este apartado es mostrar le proceso que se ha seguido que se ha seguido para implementar cambios en el proyecto. Enlazando el proceso con las herramientas y se podrán un ejemplo de un cambio para mostrar como abordaríamos el desarrollo de dicho cambio hasta llevarlo a producción. En primer lugar, antes de empezar a pensar en proponer y en hacer cambios, decidimos reunirnos para tomar dos decisiones importantes como serían la política de gestión de equipos y la política de gestión del código donde se definió como se usaría el repositorio de código (el mismo para ambos equipos), la estrategia de ramificación (gitflow) , la política de commits (conventional commits) y como se integrarían los cambios (las pull request a develop necesitan una aprobación y a master necesitan dos).
+
+Posteriormente, tras el primer milestone, los equipos que colaboraríamos decidimos hacer una reunión para repartirnos los subsistemas de la aplicación entre los dos grupos, para que cada grupo propusiese cambios en los subsistemas que le correspondiesen. En esta reunión también se definieron. Una vez repartidos los subsistemas cada equipo propuso un conjunto de posibles cambios como podrían ser el inicio de sesión con certificado digital, la reutilización de censo, la traducción, hacer las interfaces responsive etc. Siempre teniendo en cuenta las dependencias que podrían tener unas tareas con otras.
+
+Tras proponer y repartir las tareas, aun no se podía empezar a desarrollar cambios ya que faltaban algunos aspectos importantes por definir y tratar, por lo que ambos grupos decidimos volver a reunirnos para tratar estos aspectos. En la reunión se acordaron la política de pruebas y automatización de las mismas, la política de integración continua que se utilizaría inicialmente en el proyecto, la política de despliegue y entrega y la política de gestión de las incidencias.
+
+Tras todos esto sucesos, ya podíamos empezar a poner en práctica el proceso para implementar los cambios, por lo tanto, ahora pasaremos a comentarlo. El proceso de desarrollo comienza cuando se identifica un cambio o una incidencia, tras la identificación hay que crear una issue en Git Hub y hay que añadirla al listado de incidencias que tenemos en Google drive, quien la identifica además tiene que rellenar campos como el tipo y la descripción. Posteriormente se suele comunicar por el grupo y una vez todos somos conscientes del nuevo cambio, evaluamos el impacto que puede tener el mismo, ya que puede que el nuevo cambio afecte alguna implementación que se esté llevando a cabo en el momento.
+
+Si el cambio es una nueva funcionalidad, adicionalmente se creará otra issue y se registrará en Google drive, esta issue será para que alguien implemente pruebas sobre la nueva funcionalidad que se va a desarrollar una vez esta está lista.
+
+Tras ver el impacto del cambio se determina cual es la urgencia con la que se debe aplicar el cambio, se asigna al cambio un responsable de desarrollarlo y un supervisor para que ayude al responsable si le surge alguna duda en el proceso de desarrollo.
+
+Cuando el responsable de desarrollar el cambio creará una rama a partir de la rama develop del tipo del que sea el cambio, puede ser feat, fix o test. Tras esto, se puede empezar a trabajar en el cambio y cuando el responsable crea que ya lo tiene completamente implementado realizará los commits necesarios siguiendo la política de conventional commit, para posteriormente subir los cambios al repositorio remoto.
+
+Una vez que los cambios están en el repositorio remoto, se creará una pull request para unir estos cambios a develop, en la pull resquest se ejecutarán automáticamente varias comprobaciones, se ejecutarán los test y se comprobará que todos se ejecutan correctamente por lo que la aplicación se comporta como se espera, además se ejecutarán análisis sobre la cobertura de las pruebas, se ejecutará una comprobación sobre la compatibilidad de las dependencias y varios análisis estáticos sobre la calidad del código como los de codacy, o Qodana. Una pull request no podrá ser aceptada si los test no se ejecutan correctamente. Respecto a la calidad del código no se ha propuesto ninguna restricción para aceptar una pull request, pero en la mayoría de los casos si se añaden más de 20 issues a codacy en una pull request, solemos solicitar que se arreglen esas nuevas issues.
+
+Una vez se han ejecutado todas las comprobaciones automáticas y el revisor determina que se han pasado, el revisor procede a analizar el código para dar su visto bueno. Si da el visto bueno, aprobará el cambio y lo integrará con la rama develop.
+
+Una vez el código ya está en la rama develop, se lanza un workflow que construirá la aplicación y ejecutará los test, si por algún casual no se ejecutan correctamente, es porque el cambio al ser integrado ha sido incompatible con algo, por lo tanto, se crea una nueva issue para corregir el fallo que se halla producido y devolver la aplicación a su correcto funcionamiento.
+
+Si los test se ejecutan correctamente y el cambio no se trataba de una nueva funcionalidad, el proceso de desarrollo del cambio ha terminado. En el caso en el que los test se ejecuten correctamente y de que el cambio se trate de una nueva funcionalidad, se continuará con el proceso, por lo tanto, se asignará un responsable y un supervisor a la issue que se creo anteriormente para hacer pruebas a la nueva funcionalidad. Normalmente se intentará que el responsable de realizar las pruebas no sea la misma persona que ha desarrollado la funcionalidad ya que por experiencia sabemos que detectamos más fallos cuando la funcionalidad que estamos probando no la hemos desarrollado nosotros mismos.
+
+Una vez que ya hay un responsable para realizar las pruebas, comienza el proceso de realización de pruebas, las pruebas se realizan en la mima rama que se implemento la funcionalidad y se suben con un conventional commit que en este caso tendrá el tipo test.
+
+Una vez que están terminadas las pruebas y se han hecho los commits, se suben al repositorio remoto y allí se vuelven a hacer las mismas comprobaciones que se explicaron anteriormente. Y si se pasan y el revisor lo cree oportuno, se integra el código en develop.
+
+De nuevo, se vuelve a esperar a que las comprobaciones sobre la rama develop se ejecuten correctamente y si es el caso, el proceso de desarrollo de un cambio ha acabado.
+
+Cuando se crea conveniente por todos los integrantes de ambos equipos o cuando se acerque un milestone se lanzará una reléase y los cambios pasarán a estar en producción. El proceso para lanzar los cambios es el siguiente:
+
+Se crea una rama de reléase y en ella se comprueba de manera informal que todo funciona correctamente y además se lanzan las pruebas. Si todo funciona correctamente, se crea la Tag del lanzamiento que en nuestro caso sigue las siguientes reglas:
+
+Para cada hito del proyecto se hará un lanzamiento que contendrá una versión, siguiendo el formato X.Y.Z. Solo tendrán versión los lanzamientos.
+
+* La X identificará al lanzamiento, por ejemplo 1 significa que es el primer lanzamiento.
+* La Y identificará si tras hacer el lanzamiento se ha añadido alguna pequeña funcionalidad.
+* La Z se aumentará si se hace alguna corrección sobre lo ya lanzado en la versión.
+
+Y tras crear la tag, se sube al repositorio remoto y en el se hace una pull request hacia master, esta pull request deberá ser aceptada por dos personas y en ella también se harán las comprobaciones anteriormente mencionadas. Una vez se pasan todas las comprobaciones, se integran los cambios. Tras que los cambios estén integrados en la rama principal, el workflow que comprueba los test se volverá a ejecutar y nos dirá si todo sigue funcionando correctamente, además se ejecutará un workflow adicional que generará un changelog con respecto al anterior lanzamiento.
+
+Posteriormente se mostrará un ejemplo para que el proceso se pueda entender más adecuadamente.
 
 ### Entorno de desarrollo (800 palabras aproximadamente)
-Debe explicar cuál es el entorno de desarrollo que ha usado, cuáles son las versiones usadas y qué pasos hay que seguir para instalar tanto su sistema como los subsistemas relacionados para hacer funcionar el sistema al completo. Si se han usado distintos entornos de desarrollo por parte de distintos miembros del grupo, también debe referenciarlo aquí. 
+
+El entorno de desarrollo que ha decidido usar el equipo decide-part-chiquito2 ha sido **Visual Studio Code** dado que todos estamos familiarizados con el mismo tras usarlo durante toda la carrera. Sin embargo, si hablamos de la manera en la que hemos utilizado Ubuntu, difiere un poco. Casi todos los miembros del grupo han instalado una máquina virtual de Ubuntus en VitualBox, a diferencia de Maria Vico y Sergio Santiago que tienes equipos con sistema Linux. Con respecto a la versión de **Python** usada, se ha instalado la recomendada a principio de curso **(Python 3.10)** dentro del entorno virtual que más adelante se explicará cómo instalar.
+
+En cuanto a las dependencias del proyecto, se encuentran registradas dentro del archivo **requirements.txt** que se encuentra en la carpeta raíz del proyecto. Para proteger las claves, hemos utilizado la librería **python-decouple** que garantiza que no se expongan los datos privados. Además, para poder hacer el despliegue mediante **Docker**, hemos utilizado la librería **whitenoise**, necesaria para la gestión de los archivos estáticos del proyecto dado que, usando únicamente Django, hemos tenido problemas para que Docker lo encontrara. Este es el contenido del archivo **requirements.txt**:
+
+* Django==4.1
+* pycryptodome==3.15.0
+* djangorestframework==3.14.0
+* django-cors-headers==3.13.0
+* requests==2.28.1
+* django-filter==22.1
+* psycopg2==2.9.4
+* coverage==6.5.0
+* jsonnet==0.18.0
+* django-nose==1.4.6
+* django-rest-swagger==2.2.0
+* selenium==4.7.2
+* django-unfold==0.16.0
+* locust==2.17.0
+* webdriver-manager==4.0.1
+* dj-database-url==2.1.0
+* pynose==1.4.8
+* whitenoise==6.5.0
+* gunicorn==21.2.0
+* django-livereload-server==0.5
+* django-admin-autocomplete-filter==0.7.1
+* social-auth-app-django==5.4.0
+* django-user-agents==0.4.0
+* django-extensions==3.2.3
+* django-auditlog==2.3.0
+* cryptography==41.0.7
+* python-decouple==3.8
+
+Para la instalación del sistema, debe seguir los siguientes pasos:
+1. Descargar e instalar un entorno de desarrollo **(Visual Studio Code)** y el sistema de control de versiones **Git**.
+2. Clonar el repositorio de decide-part-chiquito.
+3. Copiar el archivo **local_settings.example.py** que se encuentra en **./decide** y renombrar a **local_settings.py** para configurar el proyecto para que sea posible lanzarlo en local.
+4. Crear un archivo **.env** en tres ubicaciones diferentes donde se encuentran las claves que no pueden ser expuestas en el archivo **settings.py**:
+  - ./decide
+  - ./docker
+  - ./vagrant/files
+5. Abrir la terminal y ejecutar el comando **./init.sh** en la carpeta raíz del repositorio clonado para realizar el proceso de construcción del sistema mediante un script que realiza las siguientes acciones:
+  - Crea y activa un entorno virtual venv.
+  - Crea una base de datos postgres.
+  - Instala las dependencias del proyecto.
+  - Realiza las migraciones necesarias.
+  - Comprueba si pasa los test definidos y hace un análisis de cobertura del código.
+  -  Popula la base de datos.
+  -  Levanta la aplicación.
+
+Si necesita acceso como administrador, puede usar como credenciales de administrador el usuario admin y contraseña admin para entrar al panel del administrador o puede ejecutar el comando **./manage.py createsuperuser** dentro de la carpeta **./decide** para crear un superusuario e iniciar sesión con él en la aplicación.
+
+Tras realizar todos los pasos, ya podrá levantar el proyecto y acceder a la url **localhost:8000** sin ningún problema.
 
 ### Ejercicio de propuesta de cambio
-Se presentará un ejercicio con una propuesta concreta de cambio en la que a partir de un cambio que se requiera, se expliquen paso por paso (incluyendo comandos y uso de herramientas) lo que hay que hacer para realizar dicho cambio. Debe ser un ejercicio ilustrativo de todo el proceso de evolución y gestión de la configuración del proyecto. 
+
+Como ejemplo de propuesta de cambio proponemos hacer un tipo nuevo de recuento, por ejemplo Webster. Para implementar esta funcionalidad, los módulos modificados serían: voting, para permitir elegir el tipo de recuento que quieres usar en la votación y añadir el recuento de webster, postproc para realizar la lógica del recuento de webster y visualizer para poder mostrar los resultados con escaños adaptados a este nuevo tipo de recuento.
+
+Para llevar a cabo este incremento, un miembro del grupo debería crear una nueva issue en GitHub en la cuál simplemente añade un título que describa en pocas palabras qué se debe implementar. Tras ello, añadirá en Drive, en el listado de incidencias, el ID de dicha incidencia, una breve descripción y el tipo de incidencia, luego, a través de la plataforma Whatsapp, en la que tenemos un grupo en común con todos los miembros de decide-part-chiquito, enviará un mensaje explicando la nueva incidencia encontrada y a qué módulos puede afectar dicha implementación. Además, al ser el cambio una nueva funcionalidad, debería añadir la issue en GitHub para que otro miembro realice test a la mejora que se implemente.
+
+Los miembros debaten la urgencia de la funcionalidad y acuerdan una persona encargada de solucionar dicha incidencia y un supervisor para que compruebe el correcto funcionamiento de la misma. Estos miembros deben rellenar y actualizar los campos tanto de la incidencia en el Drive como de la issue en GitHub, añadiendo las etiquetas correspondientes.
+
+Una vez hecho esto, el encargado de la issue creará una rama llamada feat/webster a través de develop, para ello, en la consola de comandos hará:
+
+- git checkout develop
+- git pull
+- git checkout -b feat/webster
+
+En esta rama el usuario hará todos los cambios necesarios para que funcione el nuevo recuento en los módulos acordados. Para poder realizar estos cambios, recomendamos el uso de Visual Studio Code entre todos los miembros, pero no limitamos el uso de cualquier entorno de desarrollo. Una vez hecho esto, a través de la consola hará:
+
+- git add .
+- git commit -m “feat webster count done
+
+Recuento webster finalizado completamente”
+- git push origin feat/webster
+
+Tras esto, la rama se actualiza en remoto y el encargado de la incidencia realizará una pull request desde esa rama hasta develop, en la descripción de la pull request añadirá una descripción detallada de los cambios realizados, incluyendo fotos si es necesario tanto de la funcionalidad como de los tests revisados que se ejecuten correctamente. Además, asignará la issue inicialmente creada a la pull request.
+
+Por último, el supervisor establecido al inicio del proceso, comprueba que todos los workflows automáticos lanzados al hacer la pull request funcionan adecuadamente, excepto el codacy, el cuál puede tener algún error siempre que no sea crítico, y accede a la rama nueva y comprueba que todo funciona correctamente, para ello, en la consola realiza los pasos siguientes:
+
+- git switch feat/webster
+- git pull
+- pip install -r requirements.txt
+- cd decide
+- ./manage.py makemigrations
+- ./manage.py migrate
+- ./manage.py test
+
+Si todos los tests funcionan correctamente, el supervisor realiza:
+
+- ./manage.py runserver
+
+De esta manera lanza el proyecto en local y comprueba que el nuevo recuento implementado funciona de manera adecuada y por tanto puede ser mergeado a la rama develop sin ningún problema.
+
+Tras estas comprobaciones, el supervisor confirma a través del grupo de Whatsapp que todo funciona correctamente, por lo tanto, un revisor acepta la pull request y adjunta alguna prueba del correcto funcionamiento si lo cree necesario y acepta el merge a la rama develop.
+
+Si seguimos con el flujo normal de una propuesta de cambio, se debe asignar los tests de la nueva funcionalidad a un miembro, preferiblemente que no haya formado parte del proceso, y dicho miembro se encargará de probar, diseñando nuevos tests, que la funcionalidad realizada actúa como esperábamos. Estos test se deben realizar preferiblemente en la misma rama en la cuál se hizo la funcionalidad.
 
 ### Conclusiones y trabajo futuro
-Se enunciarán algunas conclusiones y se presentará un apartado sobre las mejoras que se proponen para el futuro (curso siguiente) y que no han sido desarrolladas en el sistema que se entrega
+
+Como conclusiones, podemos afirmar que durante la realización de este proyecto hemos conseguido entender la enorme importancia que tiene una buena gestión del código fuente para mantener un desarrollo agil y con buenas prácticas. También, como se puede ver en nuestra cobertura de código, la realización de pruebas ha sido un factor muy importante, ya que nos ha ahorrado mucho tiempo a la hora de detectar errores. Sin embargo, lo que consideramos más importante ha sido la integración continua y el uso de workflows mediante Github Actions, puesto que nos han ahorrado muchos conflictos y muchos errores a la hora de mergear dos ramas. Un punto que creemos que le deberíamos haber dado más importancia es a la gestión de comunicación, ya que se ha usado mucho WhatsApp como herramienta de comunicación y a veces se enviaban mensajes que no servían de mucha utilidad y esto hacía que se pudiera perder algún mensaje importante.
+
+Como mejoras que se podrían implementar en un futuro, se podrían remodelar y hacer más visuales las interfaces de usuario, además de implementar, fuera de la pantalla de administrador de django, una nueva interfaz de administrador más familiar para que cualquier persona pudiera crear votaciones. Respecto a nuevas funcionalidades se podrían añadir nuevos tipos de preguntas como preguntas con imágenes, videos o audios, o también implementar que se pueda enviar un enlace como invitación a una votación para que, si el usuario acepta, se cree automáticamente un nuevo censo.
